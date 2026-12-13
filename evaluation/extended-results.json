@@ -1,0 +1,18 @@
+{
+  "benchmark_date": "2026-12-13",
+  "dataset": "fixtures/dedup-extended-corpus.json",
+  "dataset_sha256": "95c9a838ffe0f8cd676c529f5bd6ab1e6409d66c6c2e928f4403297f052c4c28",
+  "pairs": 60,
+  "duplicate_pairs": 30,
+  "non_duplicate_pairs": 30,
+  "tp": 30,
+  "fp": 0,
+  "fn": 0,
+  "tn": 30,
+  "precision": 1.0,
+  "recall": 1.0,
+  "errors": [],
+  "python": "3.13.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "scope": "Curated 60-pair multi-source cross-occupation benchmark (offline; not live crawl)"
+}
