@@ -1,0 +1,168 @@
+{
+  "product": "RoleWisp Agensi Edition",
+  "version": "1.0.0",
+  "build_date": "2026-12-13",
+  "build_timestamp_policy": "Fixed ZIP timestamps and sorted UTF-8 files for deterministic rebuilds",
+  "package": "rolewisp-agensi-1.0.0.zip",
+  "bytes": 61526,
+  "sha256": "0734e7199c5e06e7f687d2706e82ec2f7a0defe73f4fd846bc028457e21e2450",
+  "text_characters": 241963,
+  "file_count": 23,
+  "files": [
+    {
+      "path": "NOTICE.txt",
+      "bytes": 476,
+      "sha256": "a879c133f9a1da4604ee980422fee136e44db9986deb6ee7ccce8def11b0988f"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 12435,
+      "sha256": "1e372efda605d3c466488c826aecfe316430b3465239b6177ced60abfc9c74d8"
+    },
+    {
+      "path": "examples/search-input.json",
+      "bytes": 1486,
+      "sha256": "3ebd1ab1ffda2649ac410f474f04fdf5c056d050a278b187dbb175e6f64c2da1"
+    },
+    {
+      "path": "references/agent-portability.md",
+      "bytes": 6241,
+      "sha256": "bb9c4876ffe534014696e69b954cebd4a9378f1a063ba3d69f7a0ff3ebd3471d"
+    },
+    {
+      "path": "references/application-and-interview.md",
+      "bytes": 3500,
+      "sha256": "35de25c9b74ca2236a47e3824c21f144a3ae21642ffd7cf3ac6551c8adf51d3f"
+    },
+    {
+      "path": "references/contracts.md",
+      "bytes": 5053,
+      "sha256": "9b38b86988e996168c30e7be5736b78b2985631f50df07bb760858a5b43edfc0"
+    },
+    {
+      "path": "references/discovery.md",
+      "bytes": 6651,
+      "sha256": "0c18c4ac8415dcb7e0a6e9b3b08b2553dd5c3610ccdeb0ef67a4f3c0b181b24a"
+    },
+    {
+      "path": "references/local-and-candidate.md",
+      "bytes": 2604,
+      "sha256": "3447f18b0c39b6e7ba3df73a6ef22f7c47fa0e65d79ea8bbc40fa9bca938b20d"
+    },
+    {
+      "path": "references/low-visibility-playbook.md",
+      "bytes": 4780,
+      "sha256": "640de3e74aed60a7ea18519576594b040493cae6e5112451d524b84e66ffef9e"
+    },
+    {
+      "path": "references/managed-tools.md",
+      "bytes": 3074,
+      "sha256": "09bfb360ca41b4fafd0e27f2079cd33b9e65bae4795219eaee03082b44bd9935"
+    },
+    {
+      "path": "references/troubleshooting.md",
+      "bytes": 2149,
+      "sha256": "956618b61449be6ea9106b0a85a548695936f18dc1262c7bb1eec5daa2cd684d"
+    },
+    {
+      "path": "references/workflow.md",
+      "bytes": 5038,
+      "sha256": "0a8b0d7bac188cdfce57c859023e388e3eb148472b5c45e77f0588b42568b6fb"
+    },
+    {
+      "path": "schemas/candidate-and-state.schema.json",
+      "bytes": 40550,
+      "sha256": "caa213dc77ad52b5faa1aab26aa85d68b703e6ef9970bc4ccd3858aa693a3142"
+    },
+    {
+      "path": "schemas/discovery-input.schema.json",
+      "bytes": 24544,
+      "sha256": "79287e6ea6e70fb42d8b26d23aa96a06aec97363621e79b4de616c3d18969736"
+    },
+    {
+      "path": "schemas/search-input.schema.json",
+      "bytes": 18533,
+      "sha256": "68384f1173c3b7589cee3ca6cad6cd25ef650f73a9a832a9bd0b41f28d799ffc"
+    },
+    {
+      "path": "schemas/search-output.schema.json",
+      "bytes": 15327,
+      "sha256": "4955c74e212a06eda9157c4cdb55ee1de165f0f48776b400cdea18e8c0e07833"
+    },
+    {
+      "path": "scripts/candidate_evidence.py",
+      "bytes": 13397,
+      "sha256": "ae0821f040fb382303dacc295252eaa91d769e4736e29002b09daee86a56c7b4"
+    },
+    {
+      "path": "scripts/control_cost.py",
+      "bytes": 7260,
+      "sha256": "673d2fff2b7710df6b47b0a888b5a37686c41bb147dd4d3147955a84d202b044"
+    },
+    {
+      "path": "scripts/discover_opportunities.py",
+      "bytes": 19475,
+      "sha256": "096f952b19b6a84132d1141044cb09a9922019ed80bff9425220bd7d31af312e"
+    },
+    {
+      "path": "scripts/finish_search.py",
+      "bytes": 18270,
+      "sha256": "0ac09351c1304982a9c7a5586300bab5f3dd82a677c0144de75e23e87fc8182c"
+    },
+    {
+      "path": "scripts/local_state.py",
+      "bytes": 9796,
+      "sha256": "d1bbb954774f54a06c97536fe737ea4ff4e68165cbcd1ca11d01a5aea2285a80"
+    },
+    {
+      "path": "scripts/process_jobs.py",
+      "bytes": 19804,
+      "sha256": "bfbd890ae9f9302200359b03913b10274f49870e5e7619754f4cf35fe2d62298"
+    },
+    {
+      "path": "templates/results.md",
+      "bytes": 1541,
+      "sha256": "3635e6e094652e86ee56e273cbf4ae0f2105f2baf6ffe9c02b18d42d6ea56aee"
+    }
+  ],
+  "release_recommendation": "ready for owner Agensi Step 3 upload and 8-point security scan",
+  "supported_capabilities": [
+    "provider-neutral two-hop public discovery planning (Hop 1 + role-pinned Hop 2 expand)",
+    "niche portal and community hiring channels with optional domain exclusions",
+    "public activity preflight and audited reporting",
+    "vacancy/signal/talent-pool triage and discovered portal verification",
+    "public email application routes",
+    "structured fact handoff",
+    "offline evidence processing",
+    "conservative deduplication",
+    "explicit eligibility and mandatory requirement gates",
+    "explainable ranking",
+    "JSON CSV and Markdown",
+    "quote ledger checks",
+    "optional job and portal state",
+    "literal claim attribution, gap mapping, draft metric review, interview briefs, and sample-disclosed career summaries"
+  ],
+  "verified_live_integrations": [],
+  "selected_agensi_data_tools": [],
+  "delivery_mode": "Public-web core. No selected managed data-tool dependency. Native host web/browser tools required.",
+  "checks": {
+    "syntax": "passed",
+    "local_links": "passed",
+    "size_file_types": "passed",
+    "dependency_boundary": "passed",
+    "agensi_eight_point_preflight": "passed",
+    "secret_patterns_detected": 0,
+    "local_paths_detected": 0
+  },
+  "tests": "See release/verification.json and tests/; offline only",
+  "benchmark": "See evaluation/results.json; passes 100% precision and 100% recall on the frozen 25-pair set; representative real-world dedup evaluation remains open",
+  "public_workflow_test": "Codex web/browser (4 vacancies, 5 fictional profiles in evaluation/public-e2e) and Google Antigravity live two-hop search_web/HTTP run (2 specialist portals, 1 vacancy, 9 retained access limits in evaluation/antigravity-live). Not a managed-tool or market-coverage test.",
+  "known_limitations": [
+    "No authenticated managed-source schemas or live managed-tool tests",
+    "Google Antigravity Chrome DevTools browser was unavailable on host (plain HTTP reader blocked on 4 WAF sites); Claude Code, Claude desktop and Cursor not executed",
+    "Representative real-world dedup evaluation not yet run (25-pair frozen synthetic corpus passes)",
+    "No marketplace review",
+    "No universal sandbox guarantee",
+    "Source usage rights unresolved"
+  ]
+}
