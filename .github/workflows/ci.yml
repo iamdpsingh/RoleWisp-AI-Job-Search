@@ -37,4 +37,5 @@ jobs:
       - name: Build and verify deterministic ZIP reproducibility
         run: |
           python3 build/verify.py
+          python3 evaluation/benchmark_extended.py
           python3 evaluation/run_public_e2e.py

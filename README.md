@@ -54,7 +54,7 @@ Prerequisites: **Python 3.10+** (verified on Python 3.13.4).
 python3 skill/rolewisp-career-intelligence/scripts/process_jobs.py < skill/rolewisp-career-intelligence/examples/search-input.json
 ```
 
-### 2. Install development dependencies and run all 87 tests
+### 2. Install development dependencies and run all 91 tests
 
 ```sh
 python3 -m pip install -r development-requirements.txt
@@ -80,7 +80,7 @@ python3 evaluation/run_public_e2e.py
 
 ### Agensi Marketplace (Step 3 Upload)
 
-Upload the ready-to-submit archive [release/rolewisp-agensi-1.0.0.zip](release/rolewisp-agensi-1.0.0.zip) directly in Agensi Creator **Step 3 (*List your first skill*)**:
+Upload the ready-to-submit archive [submission-zip/rolewisp-agensi-1.0.0.zip](submission-zip/rolewisp-agensi-1.0.0.zip) (also published on the [v1.0.0 GitHub Release](https://github.com/iamdpsingh/RoleWisp-AI-Job-Search/releases/tag/v1.0.0) and [release/rolewisp-agensi-1.0.0.zip](release/rolewisp-agensi-1.0.0.zip)) directly in Agensi Creator **Step 3 (*List your first skill*)** — see [submission-zip/UPLOAD_GUIDE.md](submission-zip/UPLOAD_GUIDE.md):
 
 - Root `SKILL.md` inside the ZIP with valid YAML frontmatter (`name`, `description`, string `metadata`).
 - **23 UTF-8 files** (`61,526` bytes compressed), zero binaries, zero symlinks, zero hidden files.
@@ -145,15 +145,14 @@ All six scripts live under [skill/rolewisp-career-intelligence/scripts](skill/ro
 
 ## Benchmarks & Evidence
 
-- **Deduplication Benchmark ([evaluation/results.json](evaluation/results.json))**: Evaluated against a frozen 25-pair labelled corpus ([fixtures/dedup-pairs.json](fixtures/dedup-pairs.json)) covering exact matches, URL variance, near-misses, and cross-host syndicated copies:
-  - **Precision**: `100%` (0 false merges)
-  - **Recall**: `100%` (13 TP / 0 FN via `syndicated_content_match`)
-  - **Throughput**: ~`0.4s` median / ~`6.56 MB` peak traced allocations for 1,000 observations.
-  - *Honest disclosure*: Larger real-world multi-source dedup evaluation remains an open empirical milestone.
+- **Deduplication Benchmarks**:
+  - **Frozen 25-pair benchmark ([evaluation/results.json](evaluation/results.json))**: Evaluated against [fixtures/dedup-pairs.json](fixtures/dedup-pairs.json) — **100% precision** / **100% recall** (`13 TP / 0 FP / 0 FN` via `syndicated_content_match`), ~`0.4s` median / ~`6.56 MB` peak traced allocations for 1,000 observations.
+  - **Extended 60-pair multi-source benchmark ([evaluation/extended-results.json](evaluation/extended-results.json))**: Evaluated against [fixtures/dedup-extended-corpus.json](fixtures/dedup-extended-corpus.json) covering 10 occupations and 6+ ATS/portal patterns — **100% precision** / **100% recall** (`30 TP / 0 FP / 0 FN / 30 TN`).
+  - *Honest disclosure*: Both benchmarks are curated offline suites; large-scale live crawl evaluation remains open.
 - **Public End-to-End Replays**:
   - Codex live acquisition + 5 candidate scenarios: [evaluation/public-e2e/accounting-experienced/results.md](evaluation/public-e2e/accounting-experienced/results.md)
   - Google Antigravity live two-hop specialist-portal run: [evaluation/antigravity-live/results.md](evaluation/antigravity-live/results.md)
-- **Automated Test Suite**: `87` offline unit, schema-contract, two-hop replay, link-resolution, and 8-point security preflight tests passing ([tests/](tests/test_core.py)).
+- **Automated Test Suite**: `91` offline unit, schema-contract, cross-host portability, injection-safety, two-hop replay, link-resolution, and 8-point security preflight tests passing ([tests/](tests/test_core.py)).
 
 ---
 
