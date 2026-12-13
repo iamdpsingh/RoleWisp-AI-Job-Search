@@ -1,0 +1,8 @@
+RoleWisp Agensi Edition 1.0.0
+Copyright 2026 Dhruv Pratap Singh. All rights reserved.
+
+This is original owner-controlled work. No code, fonts, assets or proprietary
+skill instructions from the examined reference products are bundled.
+No repository-wide licence was added or changed. Marketplace distribution remains
+subject to the owner's authorisation and the applicable platform/buyer terms.
+Python and its standard library are supplied by the buyer's existing environment.

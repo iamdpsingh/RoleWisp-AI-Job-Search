@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "now": "2026-12-11T09:00:00Z",
+  "requirements": {
+    "titles": [
+      "Data Engineer"
+    ],
+    "country": "IN",
+    "years": 2,
+    "languages": [
+      "English"
+    ],
+    "skills": [
+      "Python"
+    ]
+  },
+  "batches": [
+    {
+      "source": "synthetic-a",
+      "status": "complete",
+      "records": [
+        {
+          "source_id": "r1",
+          "title": "Data Engineer",
+          "company": "Example Company 1",
+          "location": "India",
+          "source_url": "https://careers.example.com/posting/1",
+          "application_url": "https://careers.example.com/posting/1",
+          "retrieved_at": "2026-12-11T09:00:00Z",
+          "description": "Python. Remote work from India. Minimum 2 years. English required.",
+          "facts": {
+            "countries": {
+              "value": [
+                "IN"
+              ],
+              "quote": "Remote work from India.",
+              "status": "confirmed"
+            },
+            "experience_min": {
+              "value": 2,
+              "quote": "Minimum 2 years.",
+              "status": "confirmed"
+            },
+            "languages": {
+              "value": [
+                "English"
+              ],
+              "quote": "English required.",
+              "status": "confirmed"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "source": "synthetic-b",
+      "status": "failed",
+      "records": [],
+      "reason": "Synthetic timeout"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Developer checks only. Nothing from this file is bundled in the skill ZIP.
+PyYAML==6.0.2
+jsonschema==4.24.0

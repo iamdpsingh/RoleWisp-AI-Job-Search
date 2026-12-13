@@ -1,0 +1,1471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RoleWisp candidate-and-state v1",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "audit_claims"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 10000
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "status": {
+                "enum": [
+                  "declared",
+                  "verified",
+                  "inferred"
+                ]
+              },
+              "verification_note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "evidence_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "text",
+              "evidence_id"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "version",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "gap_map"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 10000
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "status": {
+                "enum": [
+                  "declared",
+                  "verified",
+                  "inferred"
+                ]
+              },
+              "verification_note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        },
+        "job": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "company": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 60000
+            },
+            "facts": {
+              "type": "object",
+              "properties": {
+                "countries": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[A-Z]{2}$"
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "languages": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "qualifications": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "mandatory_requirements": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "workplace": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "remote",
+                        "hybrid",
+                        "onsite"
+                      ]
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "experience_min": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 80
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "seniority": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "entry",
+                        "junior",
+                        "mid",
+                        "senior",
+                        "lead",
+                        "executive"
+                      ]
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "sponsorship": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "boolean"
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "salary": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "object",
+                      "properties": {
+                        "min": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "max": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "currency": {
+                          "type": "string",
+                          "pattern": "^[A-Z]{3}$"
+                        },
+                        "period": {
+                          "enum": [
+                            "hour",
+                            "day",
+                            "week",
+                            "month",
+                            "year"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "min",
+                        "max",
+                        "currency",
+                        "period"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "employment": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "required_terms": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            }
+          },
+          "required": [
+            "title",
+            "company"
+          ],
+          "additionalProperties": false
+        },
+        "candidate": {
+          "type": "object",
+          "properties": {
+            "years": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 80
+            },
+            "languages": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "qualifications": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "mandatory_requirements": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            "workplace": {
+              "enum": [
+                "remote",
+                "hybrid",
+                "onsite"
+              ]
+            },
+            "seniority": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "evidence",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "review_draft"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 10000
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "status": {
+                "enum": [
+                  "declared",
+                  "verified",
+                  "inferred"
+                ]
+              },
+              "verification_note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        },
+        "draft_text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40000
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "evidence_id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "kind": {
+                "enum": [
+                  "achievement",
+                  "metric",
+                  "employer",
+                  "date",
+                  "qualification",
+                  "skill",
+                  "other"
+                ]
+              }
+            },
+            "required": [
+              "text",
+              "evidence_id"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "evidence",
+        "draft_text"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "interview_brief"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 10000
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "status": {
+                "enum": [
+                  "declared",
+                  "verified",
+                  "inferred"
+                ]
+              },
+              "verification_note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "id",
+              "text",
+              "source",
+              "status"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        },
+        "job": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "company": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 300
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 60000
+            },
+            "facts": {
+              "type": "object",
+              "properties": {
+                "countries": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[A-Z]{2}$"
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "languages": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "qualifications": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "mandatory_requirements": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 120
+                      },
+                      "maxItems": 50,
+                      "minItems": 1
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "workplace": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "remote",
+                        "hybrid",
+                        "onsite"
+                      ]
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "experience_min": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 80
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "seniority": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "enum": [
+                        "entry",
+                        "junior",
+                        "mid",
+                        "senior",
+                        "lead",
+                        "executive"
+                      ]
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "sponsorship": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "boolean"
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "salary": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "object",
+                      "properties": {
+                        "min": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "max": {
+                          "type": "number",
+                          "minimum": 0
+                        },
+                        "currency": {
+                          "type": "string",
+                          "pattern": "^[A-Z]{3}$"
+                        },
+                        "period": {
+                          "enum": [
+                            "hour",
+                            "day",
+                            "week",
+                            "month",
+                            "year"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "min",
+                        "max",
+                        "currency",
+                        "period"
+                      ],
+                      "additionalProperties": false
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                },
+                "employment": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120
+                    },
+                    "quote": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    },
+                    "status": {
+                      "enum": [
+                        "confirmed",
+                        "declared",
+                        "inferred"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "value",
+                    "quote",
+                    "status"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            },
+            "required_terms": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            }
+          },
+          "required": [
+            "title",
+            "company"
+          ],
+          "additionalProperties": false
+        },
+        "candidate": {
+          "type": "object",
+          "properties": {
+            "years": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 80
+            },
+            "languages": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "qualifications": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "mandatory_requirements": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            },
+            "country": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            "workplace": {
+              "enum": [
+                "remote",
+                "hybrid",
+                "onsite"
+              ]
+            },
+            "seniority": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "maxItems": 50
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "evidence",
+        "job"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "snapshot"
+        },
+        "now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "format": "date-time"
+        },
+        "jobs": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "maxItems": 1000
+        },
+        "state": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": 1
+            },
+            "jobs": {
+              "type": "object"
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              },
+              "maxItems": 5000
+            },
+            "portals": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "version",
+            "jobs",
+            "events"
+          ],
+          "additionalProperties": false
+        },
+        "portals": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "url": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096,
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "category": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              }
+            },
+            "required": [
+              "name",
+              "url",
+              "scope"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 200
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "now",
+        "jobs"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "event"
+        },
+        "now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "format": "date-time"
+        },
+        "confirmed": {
+          "const": true
+        },
+        "state": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": 1
+            },
+            "jobs": {
+              "type": "object"
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              },
+              "maxItems": 5000
+            },
+            "portals": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "version",
+            "jobs",
+            "events"
+          ],
+          "additionalProperties": false
+        },
+        "event": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "job_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "status": {
+              "enum": [
+                "shortlisted",
+                "reviewed",
+                "applied",
+                "interview",
+                "offer",
+                "rejected",
+                "withdrawn"
+              ]
+            }
+          },
+          "required": [
+            "id",
+            "job_id",
+            "status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "now",
+        "confirmed",
+        "state",
+        "event"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "delete_all"
+        },
+        "confirmed": {
+          "const": true
+        },
+        "state": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": 1
+            },
+            "jobs": {
+              "type": "object"
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              },
+              "maxItems": 5000
+            },
+            "portals": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "version",
+            "jobs",
+            "events"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "confirmed"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "action": {
+          "const": "career_summary"
+        },
+        "now": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "format": "date-time"
+        },
+        "state": {
+          "type": "object",
+          "properties": {
+            "version": {
+              "const": 1
+            },
+            "jobs": {
+              "type": "object"
+            },
+            "events": {
+              "type": "array",
+              "items": {
+                "type": "object"
+              },
+              "maxItems": 5000
+            },
+            "portals": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "version",
+            "jobs",
+            "events"
+          ],
+          "additionalProperties": false
+        },
+        "jobs": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "maxItems": 1000
+        }
+      },
+      "required": [
+        "version",
+        "action",
+        "now"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

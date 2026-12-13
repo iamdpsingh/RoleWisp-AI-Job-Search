@@ -1,0 +1,3 @@
+# Preserve RFC 4180 CRLF endings in generated CSV evidence.
+evaluation/public-e2e/**/*.csv -whitespace
+evaluation/antigravity-live/**/*.csv -whitespace
