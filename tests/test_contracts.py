@@ -55,6 +55,7 @@ class Contracts(unittest.TestCase):
             ROOT / "CONTRIBUTING.md",
             ROOT / "AGENTS.md",
             ROOT / "CHANGELOG.md",
+            ROOT / "submission-zip/UPLOAD_GUIDE.md",
             *sorted((ROOT / "docs").glob("*.md")),
             *sorted((ROOT / "skill/rolewisp-career-intelligence").rglob("*.md")),
         ]
