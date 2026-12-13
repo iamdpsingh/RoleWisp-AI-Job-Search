@@ -1,0 +1,128 @@
+{
+  "csv": "id,title,company,location,eligibility,score,application_url\r\nrw_3193aa74fc87478814b1954f,Environmental Engineer,Apex Companies,\"Charlotte, NC\",potentially_eligible,63.0,https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008\r\n",
+  "data_classification": "untrusted_source_content",
+  "generated_at": "2026-12-13T08:10:00Z",
+  "jobs": [
+    {
+      "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+      "company": "Apex Companies",
+      "conflicts": {},
+      "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+      "eligibility": "potentially_eligible",
+      "eligibility_checks": [
+        {
+          "reason": "Missing, conflicting or unconfirmed source evidence",
+          "requirement": "country",
+          "state": "unknown"
+        },
+        {
+          "reason": "Literal term match",
+          "requirement": "titles",
+          "state": "pass"
+        }
+      ],
+      "facts": {},
+      "field_provenance": {
+        "application_url": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+        "company": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+        "description": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+        "location": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+        "title": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689"
+      },
+      "flags": [],
+      "id": "rw_3193aa74fc87478814b1954f",
+      "location": "Charlotte, NC",
+      "observations": [
+        {
+          "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "company": "Apex Companies",
+          "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+          "facts": {},
+          "flags": [],
+          "location": "Charlotte, NC",
+          "observation_id": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+          "original_application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "original_source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "posted_at": null,
+          "retrieved_at": "2026-12-13T08:07:40Z",
+          "source": "public-web",
+          "source_id": "20e6d1c04adca8d28c62535cbe8cdfe5f9602c31454b6da2ba1404408244d613",
+          "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "title": "Environmental Engineer"
+        }
+      ],
+      "posted_at": null,
+      "ranking": {
+        "dimensions": {
+          "compensation": {
+            "evidence": [],
+            "max": 10,
+            "points": 0
+          },
+          "data_completeness": {
+            "evidence": "Present fields; not source credibility",
+            "max": 5,
+            "points": 3.0
+          },
+          "experience_alignment": {
+            "evidence": [],
+            "max": 10,
+            "points": 0
+          },
+          "freshness": {
+            "evidence": null,
+            "max": 5,
+            "points": 0
+          },
+          "geography": {
+            "evidence": [
+              {
+                "reason": "Missing, conflicting or unconfirmed source evidence",
+                "requirement": "country",
+                "state": "unknown"
+              }
+            ],
+            "max": 10,
+            "points": 0
+          },
+          "skill_alignment": {
+            "evidence": [
+              "environmental",
+              "consulting"
+            ],
+            "max": 35,
+            "points": 35.0
+          },
+          "title_alignment": {
+            "evidence": "Environmental Engineer",
+            "max": 25,
+            "points": 25
+          }
+        },
+        "meaning": "Preference alignment, not hiring probability",
+        "score": 63.0,
+        "unscored": [
+          "career_alignment",
+          "source_confidence",
+          "preferences_not_supplied"
+        ]
+      },
+      "retrieved_at": "2026-12-13T08:07:40Z",
+      "selected": true,
+      "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+      "title": "Environmental Engineer"
+    }
+  ],
+  "limits": "No live validation, legitimacy guarantee, legal eligibility inference or salary conversion",
+  "rejected": [],
+  "search_complete": false,
+  "sources": [
+    {
+      "reason": "Bounded public discovery; market completeness unknown",
+      "received": 1,
+      "source": "public-web",
+      "status": "partial"
+    }
+  ],
+  "version": 1
+}

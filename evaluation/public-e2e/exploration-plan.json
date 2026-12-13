@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "id": "step-1",
+      "channel": "employer_direct",
+      "role": "Accountant",
+      "region": "United States",
+      "query": "\"Accountant\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    },
+    {
+      "id": "step-2",
+      "channel": "employer_direct",
+      "role": "Registered Nurse",
+      "region": "United States",
+      "query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    },
+    {
+      "id": "step-3",
+      "channel": "employer_direct",
+      "role": "Mechanical Engineer",
+      "region": "United States",
+      "query": "\"Mechanical Engineer\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    },
+    {
+      "id": "step-4",
+      "channel": "public_ats",
+      "role": "Accountant",
+      "region": "United States",
+      "query": "\"Accountant\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    },
+    {
+      "id": "step-5",
+      "channel": "public_ats",
+      "role": "Registered Nurse",
+      "region": "United States",
+      "query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    },
+    {
+      "id": "step-6",
+      "channel": "public_ats",
+      "role": "Mechanical Engineer",
+      "region": "United States",
+      "query": "\"Mechanical Engineer\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "requires": "web_search",
+      "available": true,
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification"
+    }
+  ],
+  "max_queries": 6,
+  "planned_queries": 6,
+  "max_pages": 24,
+  "unplanned_roles": [],
+  "unplanned_regions": [],
+  "public_page_verification_available": true,
+  "exhaustive": false,
+  "paid_calls_authorised": false,
+  "disclosure": "A bounded public research plan. No private/unadvertised access or absence-from-all-boards claim. No query has executed."
+}

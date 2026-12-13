@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "now": "2026-12-11T22:33:47Z",
+  "requirements": {
+    "titles": [
+      "Mechanical Engineer"
+    ],
+    "country": "US",
+    "workplace": "remote",
+    "mandatory_requirements": [
+      "US citizenship",
+      "Interim Secret clearance",
+      "Residence in an allowed remote city"
+    ]
+  },
+  "batches": [
+    {
+      "reason": "Bounded public discovery; market completeness unknown",
+      "records": [
+        {
+          "application_url": null,
+          "company": "COUNT",
+          "description": "Remote Full-time\n5+ years of experience in accounting\nApply by email (careers@getcount.com)",
+          "facts": {
+            "experience_min": {
+              "quote": "5+ years of experience in accounting",
+              "status": "confirmed",
+              "value": 5
+            },
+            "workplace": {
+              "quote": "Remote Full-time",
+              "status": "confirmed",
+              "value": "remote"
+            }
+          },
+          "location": null,
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "8e585713c59674bfaadcb09bef4a8ab7afd2cc4839700550369ee98ed47eb97a",
+          "source_url": "https://www.getcount.com/us/careers/accountant-customer-support",
+          "title": "Accountant Customer Support"
+        },
+        {
+          "application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+          "company": "SAIC",
+          "description": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+          "facts": {
+            "mandatory_requirements": {
+              "quote": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+              "status": "confirmed",
+              "value": [
+                "US citizenship",
+                "Interim Secret clearance"
+              ]
+            },
+            "workplace": {
+              "quote": "Potential for Remote Work: On-Site",
+              "status": "confirmed",
+              "value": "onsite"
+            }
+          },
+          "location": "Crane, IN, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "8e0fab082765d7ae8eb7fbcfc9735a5e41aa64f02bfb379575d78544a1284ce3",
+          "source_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+          "title": "Mechanical Engineer"
+        },
+        {
+          "application_url": null,
+          "company": "SAIC",
+          "description": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+          "facts": {
+            "mandatory_requirements": {
+              "quote": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+              "status": "confirmed",
+              "value": [
+                "Interim Secret clearance",
+                "Residence in an allowed remote city"
+              ]
+            },
+            "workplace": {
+              "quote": "Remote",
+              "status": "confirmed",
+              "value": "remote"
+            }
+          },
+          "location": "Remote Work, IN, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "c582a2194e025f0661c3c3dc787f7a9b0e7bfcc6daaff703d4fa2ce5c7fb40b4",
+          "source_url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+          "title": "Mechanical Engineer"
+        },
+        {
+          "application_url": null,
+          "company": "Northwell Health",
+          "description": "Current license to practice as a Registered Professional Nurse in New York State.\nAPPLY NOW",
+          "facts": {
+            "qualifications": {
+              "quote": "Current license to practice as a Registered Professional Nurse in New York State.",
+              "status": "confirmed",
+              "value": [
+                "New York Registered Professional Nurse licence"
+              ]
+            }
+          },
+          "location": "New York, New York, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "5f9e9f5c9fb04787993be2c473a9b07fe97acd6e6c4e323b49e0c10a86b2cae2",
+          "source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+          "title": "Registered Nurse (RN)- Operating Room (OR)"
+        }
+      ],
+      "source": "public-web",
+      "status": "partial"
+    }
+  ]
+}

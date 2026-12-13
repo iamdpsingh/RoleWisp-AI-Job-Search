@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "action": "triage",
+  "now": "2026-12-13T08:10:00Z",
+  "leads": [
+    {
+      "url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+      "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+      "company": "Apex Companies",
+      "title": "Environmental Engineer",
+      "location": "Charlotte, NC",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "discovery_channel": "public_ats",
+      "authority_note": "Inspected official Apex Companies career page (apexcos.com/careers/apex-career-opportunities/) and its Greenhouse posting (job-boards.greenhouse.io/apexcompanies/jobs/5480728008), which cross-link each other's public domains. Short excerpt only; full qualification text beyond excerpt not extracted.",
+      "page_state": "open",
+      "source_text": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+      "quote": "Job Application for Environmental Engineer at Apex Companies",
+      "checked_at": "2026-12-13T08:07:40Z"
+    },
+    {
+      "url": "https://careers.ctbuh.org/job/civil-environmental-engineer-mid-level-germantown-md-da5ca30dac61f529718444b23c80a101b",
+      "company": "Tetra Tech",
+      "title": "Civil/Environmental Engineer Mid Level",
+      "location": "Germantown, MD",
+      "kind": "vacancy",
+      "authority": "third_party",
+      "discovery_channel": "niche_portal",
+      "authority_note": "Found on the CTBUH specialist association career portal (careers.ctbuh.org); Tetra Tech's own corporate career site was not inspected within the 16-page cap.",
+      "page_state": "open",
+      "source_text": "Civil/Environmental Engineer Mid Level Tetra Tech Germantown, MD Share Apply for This Job The Opportunity: Tetra Tech is adding a Civil Engineer to our Environmental Consulting team in Germantown, Maryland.",
+      "quote": "Tetra Tech is adding a Civil Engineer to our Environmental Consulting team in Germantown, Maryland.",
+      "checked_at": "2026-12-13T08:07:42Z"
+    },
+    {
+      "url": "https://ecojobs.com/environmental-science-and-engineering-jobs/",
+      "company": "EcoJobs listed employer (Albany, NY)",
+      "title": "Environmental Analyst or Engineer",
+      "location": "Albany, NY",
+      "kind": "vacancy",
+      "authority": "third_party",
+      "discovery_channel": "niche_portal",
+      "authority_note": "Listed on the EcoJobs.com specialist environmental category page; original employer career page was not inspected within the 16-page cap.",
+      "page_state": "open",
+      "source_text": "Environmental Analyst or Engineer Albany, NY Protect the natural environment and public health for the communities of New York by assisting with an administrative consent order to abate combined sewer overflows (CSO) within the New York City watershed.",
+      "quote": "Environmental Analyst or Engineer Albany, NY",
+      "checked_at": "2026-12-13T08:08:08Z"
+    },
+    {
+      "url": "https://jobs.sutterhealth.org/us/en",
+      "company": "Sutter Health",
+      "title": null,
+      "kind": "talent_pool",
+      "authority": "employer_verified",
+      "discovery_channel": "employer_direct",
+      "authority_note": "Inspected official Sutter Health careers portal; plain HTTP read showed the employer career index rather than a specific open requisition.",
+      "page_state": "unknown",
+      "source_text": "Careers at Sutter Health | Find Your Future Search results Find Your Future Come change lives with us.",
+      "quote": "Come change lives with us.",
+      "checked_at": "2026-12-13T08:08:38Z"
+    }
+  ],
+  "discovered_portals": [
+    {
+      "name": "EcoJobs.com",
+      "url": "https://ecojobs.com/",
+      "scope": "Environmental science, engineering, conservation, energy and sustainability job board",
+      "category": "niche_sector_board",
+      "authority_note": "Inspected public homepage and engineering category page; lists specialist environmental and conservation openings.",
+      "checked_at": "2026-12-13T08:07:46Z",
+      "source_text": "EcoJobs.com - Environmental Jobs & Conservation Jobs - Best Source of Green Jobs for over 20 years",
+      "quote": "Best Source of Green Jobs for over 20 years"
+    },
+    {
+      "name": "CTBUH Career Center",
+      "url": "https://careers.ctbuh.org/",
+      "scope": "Council on Tall Buildings and Urban Habitat civil, structural and environmental engineering portal",
+      "category": "professional_association",
+      "authority_note": "Inspected public association career portal and one live civil/environmental engineering listing.",
+      "checked_at": "2026-12-13T08:08:10Z",
+      "source_text": "Explore Top Career Opportunities in Vertical Urbanism Find a Job Featured Jobs",
+      "quote": "Explore Top Career Opportunities in Vertical Urbanism"
+    }
+  ]
+}

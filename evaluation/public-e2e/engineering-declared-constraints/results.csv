@@ -1,0 +1,5 @@
+id,title,company,location,eligibility,score,application_url
+rw_dbc31a15f50e6f5491e40f5a,Mechanical Engineer,SAIC,"Remote Work, IN, United States",potentially_eligible,28.0,https://jobs.saic.com/jobs/18516152-mechanical-engineer
+rw_d2065c3a22c291a40d18978a,Mechanical Engineer,SAIC,"Crane, IN, United States",confirmed_mismatch,29.0,https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0
+rw_9eb961c22ab837908bb9d013,Registered Nurse (RN)- Operating Room (OR),Northwell Health,"New York, New York, United States",confirmed_mismatch,3.0,https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450
+rw_91b881c95a6b9c771a4f6c4b,Accountant Customer Support,COUNT,,confirmed_mismatch,2.0,https://www.getcount.com/us/careers/accountant-customer-support

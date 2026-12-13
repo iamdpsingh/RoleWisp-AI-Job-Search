@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "action": "plan",
+  "roles": [
+    "Environmental Engineer",
+    "Registered Nurse"
+  ],
+  "locations": [
+    "United States"
+  ],
+  "capabilities": [
+    "web_search",
+    "public_fetch"
+  ],
+  "channels": [
+    "niche_portals",
+    "employer_direct",
+    "public_ats"
+  ],
+  "exclude_domains": [
+    "linkedin.com",
+    "indeed.com",
+    "glassdoor.com",
+    "ziprecruiter.com",
+    "monster.com"
+  ],
+  "max_queries": 8,
+  "max_pages": 16
+}

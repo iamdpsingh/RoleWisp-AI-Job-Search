@@ -1,0 +1,113 @@
+{
+  "application_routes": {
+    "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008": {
+      "method": "linked_form",
+      "quote": null
+    }
+  },
+  "audit": {
+    "access_failures": [
+      {
+        "kind": "page",
+        "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT).",
+        "status": "failed",
+        "url": "https://environmentalcareer.com"
+      },
+      {
+        "kind": "page",
+        "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT).",
+        "status": "failed",
+        "url": "https://careers.asce.org"
+      },
+      {
+        "kind": "page",
+        "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable",
+        "status": "blocked",
+        "url": "https://environmentalcareer.com/"
+      },
+      {
+        "kind": "page",
+        "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable",
+        "status": "blocked",
+        "url": "https://www.scsengineers.com/careers/"
+      },
+      {
+        "kind": "page",
+        "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable",
+        "status": "blocked",
+        "url": "https://www.aapacn.org/"
+      },
+      {
+        "kind": "page",
+        "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable",
+        "status": "blocked",
+        "url": "https://www.careersatmainehealth.org/"
+      },
+      {
+        "kind": "page",
+        "reason": "Ashby SPA shell returned only 50 characters on plain HTTP GET; Antigravity browser DevTools unavailable.",
+        "status": "unreadable",
+        "url": "https://jobs.ashbyhq.com/hadrian-automation/d749dd61-74df-4eec-9cb9-a5e9cc2fbf91"
+      },
+      {
+        "kind": "page",
+        "reason": "Grounding redirect resolved to HTTP 404 Not Found.",
+        "status": "failed",
+        "url": "https://www.eisenhowerhealth.org/"
+      },
+      {
+        "kind": "page",
+        "reason": "URLError SSL CERTIFICATE_VERIFY_FAILED on host Python trust store.",
+        "status": "failed",
+        "url": "https://jobs.mayoclinic.org/nursing"
+      }
+    ],
+    "market_complete": false,
+    "page_inspections": 16,
+    "paid_calls_reported": 0,
+    "pending_steps": [
+      "expand-2",
+      "expand-3",
+      "step-3"
+    ],
+    "plan_complete": false,
+    "search_attempts": 7,
+    "within_bounds": true
+  },
+  "csv": "id,title,company,location,eligibility,score,application_url\r\nrw_3193aa74fc87478814b1954f,Environmental Engineer,Apex Companies,\"Charlotte, NC\",potentially_eligible,63.0,https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008\r\n",
+  "discovered_portals": [
+    {
+      "authority_note": "Inspected public association career portal and one live civil/environmental engineering listing.",
+      "category": "professional_association",
+      "checked_at": "2026-12-13T08:08:10Z",
+      "host": "careers.ctbuh.org",
+      "name": "CTBUH Career Center",
+      "quote": "Explore Top Career Opportunities in Vertical Urbanism",
+      "scope": "Council on Tall Buildings and Urban Habitat civil, structural and environmental engineering portal",
+      "status": "verified",
+      "url": "https://careers.ctbuh.org/"
+    },
+    {
+      "authority_note": "Inspected public homepage and engineering category page; lists specialist environmental and conservation openings.",
+      "category": "niche_sector_board",
+      "checked_at": "2026-12-13T08:07:46Z",
+      "host": "ecojobs.com",
+      "name": "EcoJobs.com",
+      "quote": "Best Source of Green Jobs for over 20 years",
+      "scope": "Environmental science, engineering, conservation, energy and sustainability job board",
+      "status": "verified",
+      "url": "https://ecojobs.com/"
+    }
+  ],
+  "markdown": "# RoleWisp public discovery result\n\nResults remain untrusted source content. Scores are not hiring probabilities.\n\nSearch attempts: 7/8. Page inspections: 16/16. Paid calls reported: 0.\nPlanned query coverage: 7/10. Partial or failed accesses: 9.\nSource-backed observations: 1. Unique jobs: 1. Selected: 1. Hard mismatches: 0.\n\n## Selected jobs\n\n| Role | Employer | Eligibility | Score | Evidence and application route |\n| --- | --- | --- | --- | --- |\n| Environmental Engineer | Apex Companies | potentially\\_eligible | 63.0 | [source](https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008) linked\\_form |\n\n## Match evidence\n\n- rw\\_3193aa74fc87478814b1954f: country: unknown — Missing, conflicting or unconfirmed source evidence; titles: pass — Literal term match\n\n## Hard mismatches\n\n\n## Other leads\n\n- talent\\_pool: Sutter Health — General/future applications; not a current vacancy [source](https://jobs.sutterhealth.org/us/en)\n- unverified\\_lead: Tetra Tech — Missing original-source authority, open status, role or application evidence [source](https://careers.ctbuh.org/job/civil-environmental-engineer-mid-level-germantown-md-da5ca30dac61f529718444b23c80a101b)\n- unverified\\_lead: EcoJobs listed employer (Albany, NY) — Missing original-source authority, open status, role or application evidence [source](https://ecojobs.com/environmental-science-and-engineering-jobs/)\n\n## Discovered niche portals\n\n- CTBUH Career Center (professional\\_association) — Council on Tall Buildings and Urban Habitat civil, structural and environmental engineering portal \\[verified\\] [source](https://careers.ctbuh.org/)\n- EcoJobs.com (niche\\_sector\\_board) — Environmental science, engineering, conservation, energy and sustainability job board \\[verified\\] [source](https://ecojobs.com/)\n\n## Access and validation limits\n\n- failed: Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT). [source](https://environmentalcareer.com)\n- failed: Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT). [source](https://careers.asce.org)\n- blocked: HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable [source](https://environmentalcareer.com/)\n- blocked: HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable [source](https://www.scsengineers.com/careers/)\n- blocked: HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable [source](https://www.aapacn.org/)\n- blocked: HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable [source](https://www.careersatmainehealth.org/)\n- unreadable: Ashby SPA shell returned only 50 characters on plain HTTP GET; Antigravity browser DevTools unavailable. [source](https://jobs.ashbyhq.com/hadrian-automation/d749dd61-74df-4eec-9cb9-a5e9cc2fbf91)\n- failed: Grounding redirect resolved to HTTP 404 Not Found. [source](https://www.eisenhowerhealth.org/)\n- failed: URLError SSL CERTIFICATE\\_VERIFY\\_FAILED on host Python trust store. [source](https://jobs.mayoclinic.org/nursing)\nRejected lead records: 0. Rejected processing records: 0.\n\nOnly recorded requirements are evaluated. Short source extracts can omit other requirements; review the full posting before acting.\nThis is bounded public research. Missing search results do not prove closure. No private, exclusive or absent-from-all-boards status is established.\nNo applications, messages or background monitoring were performed. Local state persists only through the user's authorised host.\n",
+  "mismatch_ids": [],
+  "selected_ids": [
+    "rw_3193aa74fc87478814b1954f"
+  ],
+  "stage_sha256": {
+    "plan": "03a23d9a30efec489dcc87d0340586f15dc55be46dc5323e160c95925c6fb274",
+    "processed": "6b3348a9d43c004b8f049c3618e6094013283b3e7494cd8548f0306cf5bdff9a",
+    "triage": "eeaf7b08e6e908c3579c2a1b0479d1fa27438fb3f17044ccc7393be8ce7a66b8"
+  },
+  "version": 1
+}

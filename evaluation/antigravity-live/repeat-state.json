@@ -1,0 +1,46 @@
+{
+  "changes": [],
+  "not_observed": [],
+  "portal_changes": [],
+  "state": {
+    "events": [],
+    "jobs": {
+      "rw_3193aa74fc87478814b1954f": {
+        "first_seen": "2026-12-13T08:10:00Z",
+        "last_seen": "2026-12-13T08:10:00Z",
+        "record": {
+          "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "company": "Apex Companies",
+          "eligibility": "potentially_eligible",
+          "location": "Charlotte, NC",
+          "posted_at": null,
+          "title": "Environmental Engineer"
+        },
+        "status": null
+      }
+    },
+    "portals": {
+      "https://careers.ctbuh.org/": {
+        "first_seen": "2026-12-13T08:10:00Z",
+        "last_seen": "2026-12-13T08:10:00Z",
+        "record": {
+          "category": "professional_association",
+          "name": "CTBUH Career Center",
+          "scope": "Council on Tall Buildings and Urban Habitat civil, structural and environmental engineering portal"
+        }
+      },
+      "https://ecojobs.com/": {
+        "first_seen": "2026-12-13T08:10:00Z",
+        "last_seen": "2026-12-13T08:10:00Z",
+        "record": {
+          "category": "niche_sector_board",
+          "name": "EcoJobs.com",
+          "scope": "Environmental science, engineering, conservation, energy and sustainability job board"
+        }
+      }
+    },
+    "version": 1
+  },
+  "version": 1,
+  "warning": "Not observed does not mean closed. No background monitoring occurs."
+}

@@ -1,0 +1,1038 @@
+{
+  "version": 1,
+  "plan": {
+    "disclosure": "A bounded public research plan. No private/unadvertised access or absence-from-all-boards claim. No query has executed.",
+    "excluded_domains": [],
+    "exhaustive": false,
+    "max_pages": 24,
+    "max_queries": 8,
+    "paid_calls_authorised": false,
+    "planned_queries": 6,
+    "public_page_verification_available": true,
+    "steps": [
+      {
+        "available": true,
+        "channel": "employer_direct",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-1",
+        "query": "\"Accountant\" \"United States\" (careers OR vacancies OR \"open positions\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Accountant"
+      },
+      {
+        "available": true,
+        "channel": "employer_direct",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-2",
+        "query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Registered Nurse"
+      },
+      {
+        "available": true,
+        "channel": "employer_direct",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-3",
+        "query": "\"Mechanical Engineer\" \"United States\" (careers OR vacancies OR \"open positions\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Mechanical Engineer"
+      },
+      {
+        "available": true,
+        "channel": "public_ats",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-4",
+        "query": "\"Accountant\" \"United States\" (\"job description\" OR \"apply for this job\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Accountant"
+      },
+      {
+        "available": true,
+        "channel": "public_ats",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-5",
+        "query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Registered Nurse"
+      },
+      {
+        "available": true,
+        "channel": "public_ats",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-6",
+        "query": "\"Mechanical Engineer\" \"United States\" (\"job description\" OR \"apply for this job\")",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Mechanical Engineer"
+      }
+    ],
+    "unplanned_regions": [],
+    "unplanned_roles": [],
+    "version": 1
+  },
+  "activity": [
+    {
+      "kind": "search",
+      "step_id": "step-1",
+      "executed_query": "\"Accountant\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "search",
+      "step_id": "step-2",
+      "executed_query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "search",
+      "step_id": "step-3",
+      "executed_query": "\"Mechanical Engineer\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "search",
+      "step_id": "step-4",
+      "executed_query": "\"Accountant\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "search",
+      "step_id": "step-5",
+      "executed_query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "search",
+      "step_id": "step-6",
+      "executed_query": "\"Mechanical Engineer\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "status": "completed",
+      "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+      "status": "failed",
+      "reason": "Text-reader access error; employer index link was inspected earlier during exploration."
+    },
+    {
+      "kind": "page",
+      "url": "https://www.getcount.com/us/careers",
+      "status": "completed",
+      "reason": "Employer index and talent-pool section."
+    },
+    {
+      "kind": "page",
+      "url": "https://www.getcount.com/us/careers/accountant-customer-support",
+      "status": "completed",
+      "reason": "Original role and public recruiting route."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+      "status": "failed",
+      "reason": "Text-reader access error; browser fallback followed."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+      "status": "completed",
+      "reason": "Original role with geographic and clearance restrictions."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+      "status": "failed",
+      "reason": "Text-reader access error; browser fallback followed."
+    },
+    {
+      "kind": "page",
+      "url": "https://www.automatiqgpt.ai/careers/revenue-accountant",
+      "status": "completed",
+      "reason": "Explicit future opening."
+    },
+    {
+      "kind": "page",
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+      "status": "unreadable",
+      "reason": "Text reader returned zero readable lines."
+    },
+    {
+      "kind": "page",
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+      "status": "failed",
+      "reason": "Old browser handle was unavailable; no page content read."
+    },
+    {
+      "kind": "page",
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+      "status": "unreadable",
+      "reason": "New browser initially showed the app loading shell."
+    },
+    {
+      "kind": "page",
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+      "status": "completed",
+      "reason": "Rendered browser showed original role, licence and APPLY NOW."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+      "status": "completed",
+      "reason": "Browser confirmed unavailable role."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+      "status": "completed",
+      "reason": "Browser confirmed role, mandatory requirements and exact application URL."
+    },
+    {
+      "kind": "employer_search",
+      "url": "https://jobs.northwell.edu/job-search-results/",
+      "status": "completed",
+      "reason": "Fresh official employer page publicly links its Oracle recruiting host. Counted as both query and page."
+    },
+    {
+      "kind": "page",
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
+      "status": "unreadable",
+      "reason": "Following the official employer link verified the exact public Oracle CX_2 destination. The text reader returned an empty app shell; no login occurred."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+      "status": "completed",
+      "reason": "Fresh bounded recheck succeeded. Employer index links both observed mechanical-engineering role URLs."
+    }
+  ],
+  "triage": {
+    "channel_counts": {
+      "other": 4
+    },
+    "counts": {
+      "closed": 1,
+      "hiring_signal": 0,
+      "source_backed_vacancy": 4,
+      "talent_pool": 2,
+      "unverified_lead": 0
+    },
+    "discovered_portals": [],
+    "leads": [
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Original jobs.apple.com browser page reports unavailable. This does not say whether the historical role was filled or withdrawn.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "closed",
+        "company": "Apple",
+        "discovery_channel": "other",
+        "index": 6,
+        "previously_seen": false,
+        "quote": "Sorry, this role does not exist or is no longer available.",
+        "reason": "Explicit closed-source state reported by the inspecting agent",
+        "source_host": "jobs.apple.com",
+        "title": "Mechanical Engineer",
+        "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "source_instructions",
+        "application_quote": "APPLY NOW",
+        "authority_note": "Current-run official jobs.northwell.edu/job-search-results/ links to the exact public Oracle host and CX_2 tenant. The destination URL was verified by following that public link without login. The role rendered with APPLY NOW. Earlier keyword-search absence and internal-only dates do not establish public closure.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "source_backed_vacancy",
+        "company": "Northwell Health",
+        "discovery_channel": "other",
+        "index": 3,
+        "previously_seen": false,
+        "quote": "APPLY NOW",
+        "reason": "Inspected source reported open; employer relationship and application route supplied",
+        "source_host": "eppr.fa.us2.oraclecloud.com",
+        "title": "Registered Nurse (RN)- Operating Room (OR)",
+        "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "source_instructions",
+        "application_quote": "Apply Now",
+        "authority_note": "Current-run recheck of jobs.saic.com/pages/mechanical-engineering-careers links this role on the same employer careers host. The original role was read via host web/browser tools. Clearance sponsorship is not visa sponsorship.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "source_backed_vacancy",
+        "company": "SAIC",
+        "discovery_channel": "other",
+        "index": 2,
+        "previously_seen": false,
+        "quote": "Minimum Clearance Required: Interim Secret",
+        "reason": "Inspected source reported open; employer relationship and application route supplied",
+        "source_host": "jobs.saic.com",
+        "title": "Mechanical Engineer",
+        "url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Current-run recheck of jobs.saic.com/pages/mechanical-engineering-careers links this role on the same employer careers host. The original role was read via host web/browser tools. Clearance sponsorship is not visa sponsorship.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "source_backed_vacancy",
+        "company": "SAIC",
+        "discovery_channel": "other",
+        "index": 1,
+        "previously_seen": false,
+        "quote": "Candidate must be a US Citizen.",
+        "reason": "Inspected source reported open; employer relationship and application route supplied",
+        "source_host": "jobs.saic.com",
+        "title": "Mechanical Engineer",
+        "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "public_email",
+        "application_quote": "Apply by email (careers@getcount.com)",
+        "authority_note": "COUNT career index links this role on the same employer domain; role page supplies the public recruiting email. No independent company-legitimacy verification.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "source_backed_vacancy",
+        "company": "COUNT",
+        "discovery_channel": "other",
+        "index": 0,
+        "previously_seen": false,
+        "quote": "Apply by email (careers@getcount.com)",
+        "reason": "Inspected source reported open; employer relationship and application route supplied",
+        "source_host": "www.getcount.com",
+        "title": "Accountant Customer Support",
+        "url": "https://www.getcount.com/us/careers/accountant-customer-support",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Original public page labels this a future role; current employer legitimacy not authenticated.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "talent_pool",
+        "company": "AutomatiqGPT",
+        "discovery_channel": "other",
+        "index": 5,
+        "previously_seen": false,
+        "quote": "Future role: We're growing fast and hiring ahead.",
+        "reason": "General/future applications; not a current vacancy",
+        "source_host": "www.automatiqgpt.ai",
+        "title": "Revenue Accountant",
+        "url": "https://www.automatiqgpt.ai/careers/revenue-accountant",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Inspected original employer career page and published application route.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-11T22:33:47Z",
+        "classification": "talent_pool",
+        "company": "COUNT",
+        "discovery_channel": "other",
+        "index": 4,
+        "previously_seen": false,
+        "quote": "We’re always looking for exceptional people.",
+        "reason": "General/future applications; not a current vacancy",
+        "source_host": "www.getcount.com",
+        "title": null,
+        "url": "https://www.getcount.com/us/careers",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      }
+    ],
+    "limits": "No network executed. Agent must check truth, source relationship, freshness and access rights. Board comparison is only the supplied URL sample.",
+    "processing_batch": {
+      "reason": "Bounded public discovery; market completeness unknown",
+      "records": [
+        {
+          "application_url": null,
+          "company": "COUNT",
+          "description": "Remote Full-time\n5+ years of experience in accounting\nApply by email (careers@getcount.com)",
+          "facts": {
+            "experience_min": {
+              "quote": "5+ years of experience in accounting",
+              "status": "confirmed",
+              "value": 5
+            },
+            "workplace": {
+              "quote": "Remote Full-time",
+              "status": "confirmed",
+              "value": "remote"
+            }
+          },
+          "location": null,
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "8e585713c59674bfaadcb09bef4a8ab7afd2cc4839700550369ee98ed47eb97a",
+          "source_url": "https://www.getcount.com/us/careers/accountant-customer-support",
+          "title": "Accountant Customer Support"
+        },
+        {
+          "application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+          "company": "SAIC",
+          "description": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+          "facts": {
+            "mandatory_requirements": {
+              "quote": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+              "status": "confirmed",
+              "value": [
+                "US citizenship",
+                "Interim Secret clearance"
+              ]
+            },
+            "workplace": {
+              "quote": "Potential for Remote Work: On-Site",
+              "status": "confirmed",
+              "value": "onsite"
+            }
+          },
+          "location": "Crane, IN, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "8e0fab082765d7ae8eb7fbcfc9735a5e41aa64f02bfb379575d78544a1284ce3",
+          "source_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+          "title": "Mechanical Engineer"
+        },
+        {
+          "application_url": null,
+          "company": "SAIC",
+          "description": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+          "facts": {
+            "mandatory_requirements": {
+              "quote": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+              "status": "confirmed",
+              "value": [
+                "Interim Secret clearance",
+                "Residence in an allowed remote city"
+              ]
+            },
+            "workplace": {
+              "quote": "Remote",
+              "status": "confirmed",
+              "value": "remote"
+            }
+          },
+          "location": "Remote Work, IN, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "c582a2194e025f0661c3c3dc787f7a9b0e7bfcc6daaff703d4fa2ce5c7fb40b4",
+          "source_url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+          "title": "Mechanical Engineer"
+        },
+        {
+          "application_url": null,
+          "company": "Northwell Health",
+          "description": "Current license to practice as a Registered Professional Nurse in New York State.\nAPPLY NOW",
+          "facts": {
+            "qualifications": {
+              "quote": "Current license to practice as a Registered Professional Nurse in New York State.",
+              "status": "confirmed",
+              "value": [
+                "New York Registered Professional Nurse licence"
+              ]
+            }
+          },
+          "location": "New York, New York, United States",
+          "retrieved_at": "2026-12-11T22:33:47Z",
+          "source_id": "5f9e9f5c9fb04787993be2c473a9b07fe97acd6e6c4e323b49e0c10a86b2cae2",
+          "source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+          "title": "Registered Nurse (RN)- Operating Room (OR)"
+        }
+      ],
+      "source": "public-web",
+      "status": "partial"
+    },
+    "rejected": [],
+    "rejected_portals": [],
+    "version": 1
+  },
+  "processed": {
+    "csv": "id,title,company,location,eligibility,score,application_url\r\nrw_9eb961c22ab837908bb9d013,Registered Nurse (RN)- Operating Room (OR),Northwell Health,\"New York, New York, United States\",potentially_eligible,28.0,https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450\r\nrw_d2065c3a22c291a40d18978a,Mechanical Engineer,SAIC,\"Crane, IN, United States\",confirmed_mismatch,4.0,https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0\r\nrw_dbc31a15f50e6f5491e40f5a,Mechanical Engineer,SAIC,\"Remote Work, IN, United States\",confirmed_mismatch,3.0,https://jobs.saic.com/jobs/18516152-mechanical-engineer\r\nrw_91b881c95a6b9c771a4f6c4b,Accountant Customer Support,COUNT,,confirmed_mismatch,2.0,https://www.getcount.com/us/careers/accountant-customer-support\r\n",
+    "data_classification": "untrusted_source_content",
+    "generated_at": "2026-12-11T22:33:47Z",
+    "jobs": [
+      {
+        "application_url": null,
+        "company": "Northwell Health",
+        "conflicts": {},
+        "description": "Current license to practice as a Registered Professional Nurse in New York State.\nAPPLY NOW",
+        "eligibility": "potentially_eligible",
+        "eligibility_checks": [
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "country",
+            "state": "unknown"
+          },
+          {
+            "reason": "Current license to practice as a Registered Professional Nurse in New York State.",
+            "requirement": "qualifications",
+            "state": "pass"
+          },
+          {
+            "reason": "Literal term match",
+            "requirement": "titles",
+            "state": "pass"
+          }
+        ],
+        "facts": {
+          "qualifications": {
+            "quote": "Current license to practice as a Registered Professional Nurse in New York State.",
+            "status": "confirmed",
+            "value": [
+              "New York Registered Professional Nurse licence"
+            ]
+          }
+        },
+        "field_provenance": {
+          "company": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4",
+          "description": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4",
+          "location": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4",
+          "qualifications": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4",
+          "title": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4"
+        },
+        "flags": [],
+        "id": "rw_9eb961c22ab837908bb9d013",
+        "location": "New York, New York, United States",
+        "observations": [
+          {
+            "application_url": null,
+            "company": "Northwell Health",
+            "description": "Current license to practice as a Registered Professional Nurse in New York State.\nAPPLY NOW",
+            "facts": {
+              "qualifications": {
+                "quote": "Current license to practice as a Registered Professional Nurse in New York State.",
+                "status": "confirmed",
+                "value": [
+                  "New York Registered Professional Nurse licence"
+                ]
+              }
+            },
+            "flags": [],
+            "location": "New York, New York, United States",
+            "observation_id": "ffc186d0fc9e902748f8d86abf35f3ebc53b1711d8d8fef54944a632f793a8c4",
+            "original_application_url": null,
+            "original_source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+            "posted_at": null,
+            "retrieved_at": "2026-12-11T22:33:47Z",
+            "source": "public-web",
+            "source_id": "5f9e9f5c9fb04787993be2c473a9b07fe97acd6e6c4e323b49e0c10a86b2cae2",
+            "source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+            "title": "Registered Nurse (RN)- Operating Room (OR)"
+          }
+        ],
+        "posted_at": null,
+        "ranking": {
+          "dimensions": {
+            "compensation": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "data_completeness": {
+              "evidence": "Present fields; not source credibility",
+              "max": 5,
+              "points": 3.0
+            },
+            "experience_alignment": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "freshness": {
+              "evidence": null,
+              "max": 5,
+              "points": 0
+            },
+            "geography": {
+              "evidence": [
+                {
+                  "reason": "Missing, conflicting or unconfirmed source evidence",
+                  "requirement": "country",
+                  "state": "unknown"
+                }
+              ],
+              "max": 10,
+              "points": 0
+            },
+            "skill_alignment": {
+              "evidence": [],
+              "max": 35,
+              "points": 0
+            },
+            "title_alignment": {
+              "evidence": "Registered Nurse (RN)- Operating Room (OR)",
+              "max": 25,
+              "points": 25
+            }
+          },
+          "meaning": "Preference alignment, not hiring probability",
+          "score": 28.0,
+          "unscored": [
+            "career_alignment",
+            "source_confidence",
+            "preferences_not_supplied"
+          ]
+        },
+        "retrieved_at": "2026-12-11T22:33:47Z",
+        "selected": true,
+        "source_url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+        "title": "Registered Nurse (RN)- Operating Room (OR)"
+      },
+      {
+        "application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+        "company": "SAIC",
+        "conflicts": {},
+        "description": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+        "eligibility": "confirmed_mismatch",
+        "eligibility_checks": [
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "country",
+            "state": "unknown"
+          },
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "qualifications",
+            "state": "unknown"
+          },
+          {
+            "reason": "Candidate declarations not supplied",
+            "requirement": "mandatory_requirements",
+            "state": "unknown"
+          },
+          {
+            "reason": "Requested terms not matched",
+            "requirement": "titles",
+            "state": "mismatch"
+          }
+        ],
+        "facts": {
+          "mandatory_requirements": {
+            "quote": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+            "status": "confirmed",
+            "value": [
+              "Interim Secret clearance",
+              "US citizenship"
+            ]
+          },
+          "workplace": {
+            "quote": "Potential for Remote Work: On-Site",
+            "status": "confirmed",
+            "value": "onsite"
+          }
+        },
+        "field_provenance": {
+          "application_url": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "company": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "description": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "location": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "mandatory_requirements": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "title": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+          "workplace": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940"
+        },
+        "flags": [],
+        "id": "rw_d2065c3a22c291a40d18978a",
+        "location": "Crane, IN, United States",
+        "observations": [
+          {
+            "application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+            "company": "SAIC",
+            "description": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+            "facts": {
+              "mandatory_requirements": {
+                "quote": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+                "status": "confirmed",
+                "value": [
+                  "Interim Secret clearance",
+                  "US citizenship"
+                ]
+              },
+              "workplace": {
+                "quote": "Potential for Remote Work: On-Site",
+                "status": "confirmed",
+                "value": "onsite"
+              }
+            },
+            "flags": [],
+            "location": "Crane, IN, United States",
+            "observation_id": "c3d22ff07a53f3e7f7fa0a64078db373373eff807d75d6cd27ab458df609a940",
+            "original_application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+            "original_source_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+            "posted_at": null,
+            "retrieved_at": "2026-12-11T22:33:47Z",
+            "source": "public-web",
+            "source_id": "8e0fab082765d7ae8eb7fbcfc9735a5e41aa64f02bfb379575d78544a1284ce3",
+            "source_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+            "title": "Mechanical Engineer"
+          }
+        ],
+        "posted_at": null,
+        "ranking": {
+          "dimensions": {
+            "compensation": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "data_completeness": {
+              "evidence": "Present fields; not source credibility",
+              "max": 5,
+              "points": 4.0
+            },
+            "experience_alignment": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "freshness": {
+              "evidence": null,
+              "max": 5,
+              "points": 0
+            },
+            "geography": {
+              "evidence": [
+                {
+                  "reason": "Missing, conflicting or unconfirmed source evidence",
+                  "requirement": "country",
+                  "state": "unknown"
+                }
+              ],
+              "max": 10,
+              "points": 0
+            },
+            "skill_alignment": {
+              "evidence": [],
+              "max": 35,
+              "points": 0
+            },
+            "title_alignment": {
+              "evidence": "Mechanical Engineer",
+              "max": 25,
+              "points": 0
+            }
+          },
+          "meaning": "Preference alignment, not hiring probability",
+          "score": 4.0,
+          "unscored": [
+            "career_alignment",
+            "source_confidence",
+            "preferences_not_supplied"
+          ]
+        },
+        "retrieved_at": "2026-12-11T22:33:47Z",
+        "selected": false,
+        "source_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+        "title": "Mechanical Engineer"
+      },
+      {
+        "application_url": null,
+        "company": "SAIC",
+        "conflicts": {},
+        "description": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+        "eligibility": "confirmed_mismatch",
+        "eligibility_checks": [
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "country",
+            "state": "unknown"
+          },
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "qualifications",
+            "state": "unknown"
+          },
+          {
+            "reason": "Candidate declarations not supplied",
+            "requirement": "mandatory_requirements",
+            "state": "unknown"
+          },
+          {
+            "reason": "Requested terms not matched",
+            "requirement": "titles",
+            "state": "mismatch"
+          }
+        ],
+        "facts": {
+          "mandatory_requirements": {
+            "quote": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+            "status": "confirmed",
+            "value": [
+              "Interim Secret clearance",
+              "Residence in an allowed remote city"
+            ]
+          },
+          "workplace": {
+            "quote": "Remote",
+            "status": "confirmed",
+            "value": "remote"
+          }
+        },
+        "field_provenance": {
+          "company": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+          "description": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+          "location": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+          "mandatory_requirements": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+          "title": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+          "workplace": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809"
+        },
+        "flags": [],
+        "id": "rw_dbc31a15f50e6f5491e40f5a",
+        "location": "Remote Work, IN, United States",
+        "observations": [
+          {
+            "application_url": null,
+            "company": "SAIC",
+            "description": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+            "facts": {
+              "mandatory_requirements": {
+                "quote": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+                "status": "confirmed",
+                "value": [
+                  "Interim Secret clearance",
+                  "Residence in an allowed remote city"
+                ]
+              },
+              "workplace": {
+                "quote": "Remote",
+                "status": "confirmed",
+                "value": "remote"
+              }
+            },
+            "flags": [],
+            "location": "Remote Work, IN, United States",
+            "observation_id": "98d907ce5d81e3fac1a2edf7272178e79a502af5d688ff567592fe401a028809",
+            "original_application_url": null,
+            "original_source_url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+            "posted_at": null,
+            "retrieved_at": "2026-12-11T22:33:47Z",
+            "source": "public-web",
+            "source_id": "c582a2194e025f0661c3c3dc787f7a9b0e7bfcc6daaff703d4fa2ce5c7fb40b4",
+            "source_url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+            "title": "Mechanical Engineer"
+          }
+        ],
+        "posted_at": null,
+        "ranking": {
+          "dimensions": {
+            "compensation": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "data_completeness": {
+              "evidence": "Present fields; not source credibility",
+              "max": 5,
+              "points": 3.0
+            },
+            "experience_alignment": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "freshness": {
+              "evidence": null,
+              "max": 5,
+              "points": 0
+            },
+            "geography": {
+              "evidence": [
+                {
+                  "reason": "Missing, conflicting or unconfirmed source evidence",
+                  "requirement": "country",
+                  "state": "unknown"
+                }
+              ],
+              "max": 10,
+              "points": 0
+            },
+            "skill_alignment": {
+              "evidence": [],
+              "max": 35,
+              "points": 0
+            },
+            "title_alignment": {
+              "evidence": "Mechanical Engineer",
+              "max": 25,
+              "points": 0
+            }
+          },
+          "meaning": "Preference alignment, not hiring probability",
+          "score": 3.0,
+          "unscored": [
+            "career_alignment",
+            "source_confidence",
+            "preferences_not_supplied"
+          ]
+        },
+        "retrieved_at": "2026-12-11T22:33:47Z",
+        "selected": false,
+        "source_url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+        "title": "Mechanical Engineer"
+      },
+      {
+        "application_url": null,
+        "company": "COUNT",
+        "conflicts": {},
+        "description": "Remote Full-time\n5+ years of experience in accounting\nApply by email (careers@getcount.com)",
+        "eligibility": "confirmed_mismatch",
+        "eligibility_checks": [
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "country",
+            "state": "unknown"
+          },
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "qualifications",
+            "state": "unknown"
+          },
+          {
+            "reason": "Requested terms not matched",
+            "requirement": "titles",
+            "state": "mismatch"
+          }
+        ],
+        "facts": {
+          "experience_min": {
+            "quote": "5+ years of experience in accounting",
+            "status": "confirmed",
+            "value": 5
+          },
+          "workplace": {
+            "quote": "Remote Full-time",
+            "status": "confirmed",
+            "value": "remote"
+          }
+        },
+        "field_provenance": {
+          "company": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da",
+          "description": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da",
+          "experience_min": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da",
+          "title": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da",
+          "workplace": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da"
+        },
+        "flags": [],
+        "id": "rw_91b881c95a6b9c771a4f6c4b",
+        "location": null,
+        "observations": [
+          {
+            "application_url": null,
+            "company": "COUNT",
+            "description": "Remote Full-time\n5+ years of experience in accounting\nApply by email (careers@getcount.com)",
+            "facts": {
+              "experience_min": {
+                "quote": "5+ years of experience in accounting",
+                "status": "confirmed",
+                "value": 5
+              },
+              "workplace": {
+                "quote": "Remote Full-time",
+                "status": "confirmed",
+                "value": "remote"
+              }
+            },
+            "flags": [],
+            "location": null,
+            "observation_id": "954b28cfd01f28a515e4ad0057bb38f26b0ca6dff2050f3644c80077e768b5da",
+            "original_application_url": null,
+            "original_source_url": "https://www.getcount.com/us/careers/accountant-customer-support",
+            "posted_at": null,
+            "retrieved_at": "2026-12-11T22:33:47Z",
+            "source": "public-web",
+            "source_id": "8e585713c59674bfaadcb09bef4a8ab7afd2cc4839700550369ee98ed47eb97a",
+            "source_url": "https://www.getcount.com/us/careers/accountant-customer-support",
+            "title": "Accountant Customer Support"
+          }
+        ],
+        "posted_at": null,
+        "ranking": {
+          "dimensions": {
+            "compensation": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "data_completeness": {
+              "evidence": "Present fields; not source credibility",
+              "max": 5,
+              "points": 2.0
+            },
+            "experience_alignment": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "freshness": {
+              "evidence": null,
+              "max": 5,
+              "points": 0
+            },
+            "geography": {
+              "evidence": [
+                {
+                  "reason": "Missing, conflicting or unconfirmed source evidence",
+                  "requirement": "country",
+                  "state": "unknown"
+                }
+              ],
+              "max": 10,
+              "points": 0
+            },
+            "skill_alignment": {
+              "evidence": [],
+              "max": 35,
+              "points": 0
+            },
+            "title_alignment": {
+              "evidence": "Accountant Customer Support",
+              "max": 25,
+              "points": 0
+            }
+          },
+          "meaning": "Preference alignment, not hiring probability",
+          "score": 2.0,
+          "unscored": [
+            "career_alignment",
+            "source_confidence",
+            "preferences_not_supplied"
+          ]
+        },
+        "retrieved_at": "2026-12-11T22:33:47Z",
+        "selected": false,
+        "source_url": "https://www.getcount.com/us/careers/accountant-customer-support",
+        "title": "Accountant Customer Support"
+      }
+    ],
+    "limits": "No live validation, legitimacy guarantee, legal eligibility inference or salary conversion",
+    "rejected": [],
+    "search_complete": false,
+    "sources": [
+      {
+        "reason": "Bounded public discovery; market completeness unknown",
+        "received": 4,
+        "source": "public-web",
+        "status": "partial"
+      }
+    ],
+    "version": 1
+  },
+  "paid_calls": 0
+}

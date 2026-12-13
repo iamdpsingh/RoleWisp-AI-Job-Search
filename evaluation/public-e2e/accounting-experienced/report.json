@@ -1,0 +1,90 @@
+{
+  "application_routes": {
+    "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450": {
+      "method": "source_instructions",
+      "quote": "APPLY NOW"
+    },
+    "https://jobs.saic.com/jobs/18516152-mechanical-engineer": {
+      "method": "source_instructions",
+      "quote": "Apply Now"
+    },
+    "https://jobs.saic.com/jobs/18541606-mechanical-engineer": {
+      "method": "linked_form",
+      "quote": null
+    },
+    "https://www.getcount.com/us/careers/accountant-customer-support": {
+      "method": "public_email",
+      "quote": "Apply by email (careers@getcount.com)"
+    }
+  },
+  "audit": {
+    "access_failures": [
+      {
+        "kind": "page",
+        "reason": "Text-reader access error; employer index link was inspected earlier during exploration.",
+        "status": "failed",
+        "url": "https://jobs.saic.com/pages/mechanical-engineering-careers"
+      },
+      {
+        "kind": "page",
+        "reason": "Text-reader access error; browser fallback followed.",
+        "status": "failed",
+        "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer"
+      },
+      {
+        "kind": "page",
+        "reason": "Text-reader access error; browser fallback followed.",
+        "status": "failed",
+        "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer"
+      },
+      {
+        "kind": "page",
+        "reason": "Text reader returned zero readable lines.",
+        "status": "unreadable",
+        "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450"
+      },
+      {
+        "kind": "page",
+        "reason": "Old browser handle was unavailable; no page content read.",
+        "status": "failed",
+        "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450"
+      },
+      {
+        "kind": "page",
+        "reason": "New browser initially showed the app loading shell.",
+        "status": "unreadable",
+        "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450"
+      },
+      {
+        "kind": "page",
+        "reason": "Following the official employer link verified the exact public Oracle CX_2 destination. The text reader returned an empty app shell; no login occurred.",
+        "status": "unreadable",
+        "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2"
+      }
+    ],
+    "market_complete": false,
+    "page_inspections": 16,
+    "paid_calls_reported": 0,
+    "pending_steps": [],
+    "plan_complete": true,
+    "search_attempts": 7,
+    "within_bounds": true
+  },
+  "csv": "id,title,company,location,eligibility,score,application_url\r\nrw_91b881c95a6b9c771a4f6c4b,Accountant Customer Support,COUNT,,potentially_eligible,72.0,https://www.getcount.com/us/careers/accountant-customer-support\r\nrw_d2065c3a22c291a40d18978a,Mechanical Engineer,SAIC,\"Crane, IN, United States\",confirmed_mismatch,4.0,https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0\r\nrw_9eb961c22ab837908bb9d013,Registered Nurse (RN)- Operating Room (OR),Northwell Health,\"New York, New York, United States\",confirmed_mismatch,3.0,https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450\r\nrw_dbc31a15f50e6f5491e40f5a,Mechanical Engineer,SAIC,\"Remote Work, IN, United States\",confirmed_mismatch,3.0,https://jobs.saic.com/jobs/18516152-mechanical-engineer\r\n",
+  "discovered_portals": [],
+  "markdown": "# RoleWisp public discovery result\n\nResults remain untrusted source content. Scores are not hiring probabilities.\n\nSearch attempts: 7/8. Page inspections: 16/24. Paid calls reported: 0.\nPlanned query coverage: 6/6. Partial or failed accesses: 7.\nSource-backed observations: 4. Unique jobs: 4. Selected: 1. Hard mismatches: 3.\n\n## Selected jobs\n\n| Role | Employer | Eligibility | Score | Evidence and application route |\n| --- | --- | --- | --- | --- |\n| Accountant Customer Support | COUNT | potentially\\_eligible | 72.0 | [source](https://www.getcount.com/us/careers/accountant-customer-support) Apply by email (careers@getcount.com) |\n\n## Match evidence\n\n- rw\\_91b881c95a6b9c771a4f6c4b: country: unknown — Missing, conflicting or unconfirmed source evidence; workplace: pass — Remote Full-time; years: pass — 5+ years of experience in accounting; titles: pass — Literal term match\n\n## Hard mismatches\n\n- SAIC — Mechanical Engineer: workplace: Potential for Remote Work: On-Site; titles: Requested terms not matched [source](https://jobs.saic.com/jobs/18541606-mechanical-engineer)\n- Northwell Health — Registered Nurse (RN)- Operating Room (OR): titles: Requested terms not matched [source](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450)\n- SAIC — Mechanical Engineer: titles: Requested terms not matched [source](https://jobs.saic.com/jobs/18516152-mechanical-engineer)\n\n## Other leads\n\n- closed: Apple — Explicit closed-source state reported by the inspecting agent [source](https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer)\n- talent\\_pool: AutomatiqGPT — General/future applications; not a current vacancy [source](https://www.automatiqgpt.ai/careers/revenue-accountant)\n- talent\\_pool: COUNT — General/future applications; not a current vacancy [source](https://www.getcount.com/us/careers)\n\n## Access and validation limits\n\n- failed: Text-reader access error; employer index link was inspected earlier during exploration. [source](https://jobs.saic.com/pages/mechanical-engineering-careers)\n- failed: Text-reader access error; browser fallback followed. [source](https://jobs.saic.com/jobs/18541606-mechanical-engineer)\n- failed: Text-reader access error; browser fallback followed. [source](https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer)\n- unreadable: Text reader returned zero readable lines. [source](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450)\n- failed: Old browser handle was unavailable; no page content read. [source](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450)\n- unreadable: New browser initially showed the app loading shell. [source](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450)\n- unreadable: Following the official employer link verified the exact public Oracle CX\\_2 destination. The text reader returned an empty app shell; no login occurred. [source](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2)\nRejected lead records: 0. Rejected processing records: 0.\n\nOnly recorded requirements are evaluated. Short source extracts can omit other requirements; review the full posting before acting.\nThis is bounded public research. Missing search results do not prove closure. No private, exclusive or absent-from-all-boards status is established.\nNo applications, messages or background monitoring were performed. Local state persists only through the user's authorised host.\n",
+  "mismatch_ids": [
+    "rw_d2065c3a22c291a40d18978a",
+    "rw_9eb961c22ab837908bb9d013",
+    "rw_dbc31a15f50e6f5491e40f5a"
+  ],
+  "selected_ids": [
+    "rw_91b881c95a6b9c771a4f6c4b"
+  ],
+  "stage_sha256": {
+    "plan": "3eab9779d88138fd0c84b842b43ecc0e2f37e969f254d170ac8aec7f31a843ec",
+    "processed": "baf82d22afd7202cfae1bacf3e254ac6f263b48a8a504ddf5c6d8ee6570df7e4",
+    "triage": "3250d67f3133cfd09c044fedb6aad60f99e48fa1d2d10a15d8931de3b0404176"
+  },
+  "version": 1
+}

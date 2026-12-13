@@ -1,0 +1,133 @@
+[
+  {
+    "kind": "search",
+    "step_id": "step-1",
+    "executed_query": "\"Environmental Engineer\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+    "status": "completed"
+  },
+  {
+    "kind": "search",
+    "step_id": "step-2",
+    "executed_query": "\"Registered Nurse\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://environmentalcareer.com",
+    "status": "failed",
+    "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT)."
+  },
+  {
+    "kind": "page",
+    "url": "https://careers.asce.org",
+    "status": "failed",
+    "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT)."
+  },
+  {
+    "kind": "search",
+    "step_id": "expand-1",
+    "executed_query": "\"Environmental Engineer\" \"United States\" site:environmentalcareer.com",
+    "status": "completed"
+  },
+  {
+    "kind": "search",
+    "step_id": "expand-4",
+    "executed_query": "\"Environmental Engineer\" site:www.scsengineers.com (careers OR jobs OR vacancies OR apply)",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://environmentalcareer.com/",
+    "status": "blocked",
+    "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+  },
+  {
+    "kind": "page",
+    "url": "https://www.scsengineers.com/careers/",
+    "status": "blocked",
+    "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+  },
+  {
+    "kind": "page",
+    "url": "https://www.aapacn.org/",
+    "status": "blocked",
+    "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+  },
+  {
+    "kind": "page",
+    "url": "https://www.careersatmainehealth.org/",
+    "status": "blocked",
+    "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+  },
+  {
+    "kind": "search",
+    "step_id": "step-5",
+    "executed_query": "\"Environmental Engineer\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+    "status": "completed"
+  },
+  {
+    "kind": "search",
+    "step_id": "step-6",
+    "executed_query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.ashbyhq.com/hadrian-automation/d749dd61-74df-4eec-9cb9-a5e9cc2fbf91",
+    "status": "unreadable",
+    "reason": "Ashby SPA shell returned only 50 characters on plain HTTP GET; Antigravity browser DevTools unavailable."
+  },
+  {
+    "kind": "page",
+    "url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://careers.ctbuh.org/job/civil-environmental-engineer-mid-level-germantown-md-da5ca30dac61f529718444b23c80a101b",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://ecojobs.com/",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://www.eisenhowerhealth.org/",
+    "status": "failed",
+    "reason": "Grounding redirect resolved to HTTP 404 Not Found."
+  },
+  {
+    "kind": "page",
+    "url": "https://apexcos.com/careers/apex-career-opportunities/",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://ecojobs.com/environmental-science-and-engineering-jobs/",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://careers.ctbuh.org/",
+    "status": "completed"
+  },
+  {
+    "kind": "search",
+    "step_id": "step-4",
+    "executed_query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+    "status": "completed"
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.mayoclinic.org/nursing",
+    "status": "failed",
+    "reason": "URLError SSL CERTIFICATE_VERIFY_FAILED on host Python trust store."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.sutterhealth.org/us/en",
+    "status": "completed"
+  }
+]

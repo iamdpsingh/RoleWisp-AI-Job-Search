@@ -1,0 +1,25 @@
+{
+  "changes": [],
+  "not_observed": [],
+  "state": {
+    "events": [],
+    "jobs": {
+      "rw_9eb961c22ab837908bb9d013": {
+        "first_seen": "2026-12-11T22:33:47Z",
+        "last_seen": "2026-12-11T22:33:47Z",
+        "record": {
+          "application_url": null,
+          "company": "Northwell Health",
+          "eligibility": "potentially_eligible",
+          "location": "New York, New York, United States",
+          "posted_at": null,
+          "title": "Registered Nurse (RN)- Operating Room (OR)"
+        },
+        "status": null
+      }
+    },
+    "version": 1
+  },
+  "version": 1,
+  "warning": "Not observed does not mean closed. No background monitoring occurs."
+}

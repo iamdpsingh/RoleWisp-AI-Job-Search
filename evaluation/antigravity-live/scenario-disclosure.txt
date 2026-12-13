@@ -1,0 +1,1 @@
+Fictional test requirements only (titles: ["Environmental Engineer"], country: "US", skills: ["environmental", "consulting"]). Not user facts, credentials, or legal eligibility decisions. Short source extracts omit full posting requirements. Country and salary remain unknown where absent.

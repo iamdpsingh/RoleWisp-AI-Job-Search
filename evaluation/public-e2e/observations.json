@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "action": "triage",
+  "now": "2026-12-11T22:33:47Z",
+  "leads": [
+    {
+      "url": "https://www.getcount.com/us/careers/accountant-customer-support",
+      "company": "COUNT",
+      "title": "Accountant Customer Support",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "authority_note": "COUNT career index links this role on the same employer domain; role page supplies the public recruiting email. No independent company-legitimacy verification.",
+      "page_state": "open",
+      "source_text": "Remote Full-time\n5+ years of experience in accounting\nApply by email (careers@getcount.com)",
+      "quote": "Apply by email (careers@getcount.com)",
+      "checked_at": "2026-12-11T22:33:47Z",
+      "application_method": "public_email",
+      "application_quote": "Apply by email (careers@getcount.com)",
+      "facts": {
+        "workplace": {
+          "value": "remote",
+          "quote": "Remote Full-time",
+          "status": "confirmed"
+        },
+        "experience_min": {
+          "value": 5,
+          "quote": "5+ years of experience in accounting",
+          "status": "confirmed"
+        }
+      }
+    },
+    {
+      "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+      "company": "SAIC",
+      "title": "Mechanical Engineer",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "authority_note": "Current-run recheck of jobs.saic.com/pages/mechanical-engineering-careers links this role on the same employer careers host. The original role was read via host web/browser tools. Clearance sponsorship is not visa sponsorship.",
+      "page_state": "open",
+      "source_text": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+      "quote": "Candidate must be a US Citizen.",
+      "checked_at": "2026-12-11T22:33:47Z",
+      "location": "Crane, IN, United States",
+      "application_url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer/apply?tm_src=0",
+      "facts": {
+        "workplace": {
+          "value": "onsite",
+          "quote": "Potential for Remote Work: On-Site",
+          "status": "confirmed"
+        },
+        "mandatory_requirements": {
+          "value": [
+            "US citizenship",
+            "Interim Secret clearance"
+          ],
+          "quote": "Potential for Remote Work: On-Site\nMinimum Clearance Required: Interim Secret\nCandidate must be a US Citizen.",
+          "status": "confirmed"
+        }
+      }
+    },
+    {
+      "url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+      "company": "SAIC",
+      "title": "Mechanical Engineer",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "authority_note": "Current-run recheck of jobs.saic.com/pages/mechanical-engineering-careers links this role on the same employer careers host. The original role was read via host web/browser tools. Clearance sponsorship is not visa sponsorship.",
+      "page_state": "open",
+      "source_text": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+      "quote": "Minimum Clearance Required: Interim Secret",
+      "checked_at": "2026-12-11T22:33:47Z",
+      "location": "Remote Work, IN, United States",
+      "application_method": "source_instructions",
+      "application_quote": "Apply Now",
+      "facts": {
+        "workplace": {
+          "value": "remote",
+          "quote": "Remote",
+          "status": "confirmed"
+        },
+        "mandatory_requirements": {
+          "value": [
+            "Interim Secret clearance",
+            "Residence in an allowed remote city"
+          ],
+          "quote": "Remote\nMinimum Clearance Required: Interim Secret\ncandidates must be located in Crane, IN (preferred), Huntsville, AL, or Washington, DC.\nApply Now",
+          "status": "confirmed"
+        }
+      }
+    },
+    {
+      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+      "company": "Northwell Health",
+      "title": "Registered Nurse (RN)- Operating Room (OR)",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "authority_note": "Current-run official jobs.northwell.edu/job-search-results/ links to the exact public Oracle host and CX_2 tenant. The destination URL was verified by following that public link without login. The role rendered with APPLY NOW. Earlier keyword-search absence and internal-only dates do not establish public closure.",
+      "page_state": "open",
+      "source_text": "Current license to practice as a Registered Professional Nurse in New York State.\nAPPLY NOW",
+      "quote": "APPLY NOW",
+      "checked_at": "2026-12-11T22:33:47Z",
+      "location": "New York, New York, United States",
+      "application_method": "source_instructions",
+      "application_quote": "APPLY NOW",
+      "facts": {
+        "qualifications": {
+          "value": [
+            "New York Registered Professional Nurse licence"
+          ],
+          "quote": "Current license to practice as a Registered Professional Nurse in New York State.",
+          "status": "confirmed"
+        }
+      }
+    },
+    {
+      "url": "https://www.getcount.com/us/careers",
+      "company": "COUNT",
+      "title": null,
+      "kind": "talent_pool",
+      "authority": "employer_verified",
+      "authority_note": "Inspected original employer career page and published application route.",
+      "page_state": "unknown",
+      "source_text": "We’re always looking for exceptional people.",
+      "quote": "We’re always looking for exceptional people.",
+      "checked_at": "2026-12-11T22:33:47Z"
+    },
+    {
+      "url": "https://www.automatiqgpt.ai/careers/revenue-accountant",
+      "company": "AutomatiqGPT",
+      "title": "Revenue Accountant",
+      "kind": "talent_pool",
+      "authority": "unknown",
+      "authority_note": "Original public page labels this a future role; current employer legitimacy not authenticated.",
+      "page_state": "unknown",
+      "source_text": "Future role: We're growing fast and hiring ahead.",
+      "quote": "Future role: We're growing fast and hiring ahead.",
+      "checked_at": "2026-12-11T22:33:47Z"
+    },
+    {
+      "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+      "company": "Apple",
+      "title": "Mechanical Engineer",
+      "kind": "vacancy",
+      "authority": "employer_verified",
+      "authority_note": "Original jobs.apple.com browser page reports unavailable. This does not say whether the historical role was filled or withdrawn.",
+      "page_state": "closed",
+      "source_text": "Sorry, this role does not exist or is no longer available.",
+      "quote": "Sorry, this role does not exist or is no longer available.",
+      "checked_at": "2026-12-11T22:33:47Z"
+    }
+  ]
+}

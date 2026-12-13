@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-12-12T06:42:36Z",
+  "verification_date_local": "2026-12-12",
+  "mode": "actual host web reads, no login or submission",
+  "links": [
+    {
+      "from": "https://jobs.northwell.edu/job-search-results/",
+      "label": "Sign in",
+      "to": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
+      "relationship": "Exact recruiting host and site namespace linked by official employer page. Linked shell has no readable text; browser read of public role is separate."
+    },
+    {
+      "from": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+      "to": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+      "relationship": "Current employer role index link; native browser separately showed the role and apply route."
+    },
+    {
+      "from": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+      "to": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+      "relationship": "Current employer role index link; role page has restricted remote residence and clearance requirements."
+    },
+    {
+      "from": "https://www.getcount.com/us/careers",
+      "to": "https://www.getcount.com/us/careers/accountant-customer-support",
+      "relationship": "Current employer index links the original public role and its email-only route."
+    }
+  ]
+}

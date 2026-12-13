@@ -1,0 +1,50 @@
+{
+  "accounting-experienced": {
+    "titles": [
+      "Accountant"
+    ],
+    "country": "US",
+    "workplace": "remote",
+    "years": 6,
+    "skills": [
+      "accounting"
+    ]
+  },
+  "accounting-junior": {
+    "titles": [
+      "Accountant"
+    ],
+    "country": "IN",
+    "workplace": "remote",
+    "years": 2
+  },
+  "nursing-licensed": {
+    "titles": [
+      "Registered Nurse"
+    ],
+    "country": "US",
+    "qualifications": [
+      "New York Registered Professional Nurse licence"
+    ]
+  },
+  "engineering-no-clearance": {
+    "titles": [
+      "Mechanical Engineer"
+    ],
+    "country": "US",
+    "workplace": "remote",
+    "mandatory_requirements": []
+  },
+  "engineering-declared-constraints": {
+    "titles": [
+      "Mechanical Engineer"
+    ],
+    "country": "US",
+    "workplace": "remote",
+    "mandatory_requirements": [
+      "US citizenship",
+      "Interim Secret clearance",
+      "Residence in an allowed remote city"
+    ]
+  }
+}

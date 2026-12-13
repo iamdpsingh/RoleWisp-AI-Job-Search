@@ -1,0 +1,159 @@
+{
+  "mode": "offline projections over recorded attempts, not live acquisition",
+  "checks": [
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 1,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 2,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 3,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 4,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 5,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 0,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 1,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 2,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 3,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 4,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 5,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 6,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 7,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 8,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 9,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 10,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 11,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 12,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 13,
+      "projected_search_attempts": 6,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 14,
+      "projected_search_attempts": 7,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 15,
+      "projected_search_attempts": 7,
+      "version": 1
+    },
+    {
+      "instruction": "Projection only. Execute at most this one attempt; then append its actual status. This is not a paid-tool approval.",
+      "may_execute": true,
+      "projected_page_inspections": 16,
+      "projected_search_attempts": 7,
+      "version": 1
+    }
+  ]
+}

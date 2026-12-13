@@ -1,0 +1,81 @@
+{
+  "disclosure": "A bounded public research plan. No private/unadvertised access or absence-from-all-boards claim. No query has executed.",
+  "excluded_domains": [],
+  "exhaustive": false,
+  "max_pages": 24,
+  "max_queries": 8,
+  "paid_calls_authorised": false,
+  "planned_queries": 6,
+  "public_page_verification_available": true,
+  "steps": [
+    {
+      "available": true,
+      "channel": "employer_direct",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-1",
+      "query": "\"Accountant\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Accountant"
+    },
+    {
+      "available": true,
+      "channel": "employer_direct",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-2",
+      "query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Registered Nurse"
+    },
+    {
+      "available": true,
+      "channel": "employer_direct",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-3",
+      "query": "\"Mechanical Engineer\" \"United States\" (careers OR vacancies OR \"open positions\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Mechanical Engineer"
+    },
+    {
+      "available": true,
+      "channel": "public_ats",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-4",
+      "query": "\"Accountant\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Accountant"
+    },
+    {
+      "available": true,
+      "channel": "public_ats",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-5",
+      "query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Registered Nurse"
+    },
+    {
+      "available": true,
+      "channel": "public_ats",
+      "execution_gate": "existing host search; inspect original public page within page cap",
+      "expected_result": "leads requiring source verification",
+      "id": "step-6",
+      "query": "\"Mechanical Engineer\" \"United States\" (\"job description\" OR \"apply for this job\")",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Mechanical Engineer"
+    }
+  ],
+  "unplanned_regions": [],
+  "unplanned_roles": [],
+  "version": 1
+}

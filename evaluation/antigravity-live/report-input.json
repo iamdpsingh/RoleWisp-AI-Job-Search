@@ -1,0 +1,556 @@
+{
+  "version": 1,
+  "plan": {
+    "disclosure": "A bounded public research plan. No private/unadvertised access or absence-from-all-boards claim. No query has executed.",
+    "excluded_domains": [
+      "linkedin.com",
+      "indeed.com",
+      "glassdoor.com",
+      "ziprecruiter.com",
+      "monster.com"
+    ],
+    "exhaustive": false,
+    "max_pages": 16,
+    "max_queries": 8,
+    "paid_calls_authorised": false,
+    "planned_queries": 6,
+    "public_page_verification_available": true,
+    "steps": [
+      {
+        "available": true,
+        "channel": "niche_portals",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "obscure or specialist job portals to inspect in Hop 2",
+        "id": "step-1",
+        "query": "\"Environmental Engineer\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer"
+      },
+      {
+        "available": true,
+        "channel": "niche_portals",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "obscure or specialist job portals to inspect in Hop 2",
+        "id": "step-2",
+        "query": "\"Registered Nurse\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Registered Nurse"
+      },
+      {
+        "available": true,
+        "channel": "employer_direct",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-3",
+        "query": "\"Environmental Engineer\" \"United States\" (careers OR vacancies OR \"open positions\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer"
+      },
+      {
+        "available": true,
+        "channel": "employer_direct",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-4",
+        "query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Registered Nurse"
+      },
+      {
+        "available": true,
+        "channel": "public_ats",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-5",
+        "query": "\"Environmental Engineer\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer"
+      },
+      {
+        "available": true,
+        "channel": "public_ats",
+        "execution_gate": "existing host search; inspect original public page within page cap",
+        "expected_result": "leads requiring source verification",
+        "id": "step-6",
+        "query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Registered Nurse"
+      }
+    ],
+    "unplanned_regions": [],
+    "unplanned_roles": [],
+    "version": 1
+  },
+  "expanded_plan": {
+    "action": "expand",
+    "disclosure": "Bounded Hop-2 expansion over discovered public portals and employers. Counts toward the run's shared query and page caps. No query has executed.",
+    "excluded_domains": [],
+    "exhaustive": false,
+    "max_pages": 12,
+    "max_queries": 4,
+    "paid_calls_authorised": false,
+    "planned_queries": 4,
+    "public_page_verification_available": true,
+    "steps": [
+      {
+        "available": true,
+        "category": "niche_sector_board",
+        "channel": "niche_portal_hop",
+        "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+        "id": "expand-1",
+        "query": "\"Environmental Engineer\" \"United States\" site:environmentalcareer.com",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer",
+        "target_host": "environmentalcareer.com",
+        "target_name": "Environmental Career Center",
+        "target_url": "https://environmentalcareer.com/"
+      },
+      {
+        "available": true,
+        "category": "professional_association",
+        "channel": "niche_portal_hop",
+        "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+        "id": "expand-2",
+        "query": "\"Environmental Engineer\" \"United States\" site:careers.asce.org",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer",
+        "target_host": "careers.asce.org",
+        "target_name": "ASCE Career Connections",
+        "target_url": "https://careers.asce.org/"
+      },
+      {
+        "available": true,
+        "category": "nursing_association",
+        "channel": "niche_portal_hop",
+        "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+        "id": "expand-3",
+        "query": "\"Environmental Engineer\" \"United States\" site:www.aapacn.org",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer",
+        "target_host": "www.aapacn.org",
+        "target_name": "AAPACN Career Center",
+        "target_url": "https://www.aapacn.org/"
+      },
+      {
+        "available": true,
+        "channel": "employer_hop",
+        "execution_gate": "inspect original employer career page within shared page cap",
+        "id": "expand-4",
+        "query": "\"Environmental Engineer\" site:www.scsengineers.com (careers OR jobs OR vacancies OR apply)",
+        "region": "United States",
+        "requires": "web_search",
+        "role": "Environmental Engineer",
+        "target_host": "www.scsengineers.com",
+        "target_name": "SCS Engineers",
+        "target_url": "https://www.scsengineers.com/careers/"
+      }
+    ],
+    "unplanned_targets": [
+      "https://www.careersatmainehealth.org/"
+    ],
+    "version": 1
+  },
+  "activity": [
+    {
+      "kind": "search",
+      "step_id": "step-1",
+      "executed_query": "\"Environmental Engineer\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+      "status": "completed"
+    },
+    {
+      "kind": "search",
+      "step_id": "step-2",
+      "executed_query": "\"Registered Nurse\" \"United States\" (\"job board\" OR \"career center\" OR \"member jobs\" OR \"vacancies portal\" OR \"job listings\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://environmentalcareer.com",
+      "status": "failed",
+      "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT)."
+    },
+    {
+      "kind": "page",
+      "url": "https://careers.asce.org",
+      "status": "failed",
+      "reason": "Antigravity Chrome DevTools browser unavailable (DevToolsActivePort ENOENT)."
+    },
+    {
+      "kind": "search",
+      "step_id": "expand-1",
+      "executed_query": "\"Environmental Engineer\" \"United States\" site:environmentalcareer.com",
+      "status": "completed"
+    },
+    {
+      "kind": "search",
+      "step_id": "expand-4",
+      "executed_query": "\"Environmental Engineer\" site:www.scsengineers.com (careers OR jobs OR vacancies OR apply)",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://environmentalcareer.com/",
+      "status": "blocked",
+      "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+    },
+    {
+      "kind": "page",
+      "url": "https://www.scsengineers.com/careers/",
+      "status": "blocked",
+      "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+    },
+    {
+      "kind": "page",
+      "url": "https://www.aapacn.org/",
+      "status": "blocked",
+      "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+    },
+    {
+      "kind": "page",
+      "url": "https://www.careersatmainehealth.org/",
+      "status": "blocked",
+      "reason": "HTTP 403 Forbidden on plain HTTP GET; Antigravity browser DevTools unavailable"
+    },
+    {
+      "kind": "search",
+      "step_id": "step-5",
+      "executed_query": "\"Environmental Engineer\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+      "status": "completed"
+    },
+    {
+      "kind": "search",
+      "step_id": "step-6",
+      "executed_query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/d749dd61-74df-4eec-9cb9-a5e9cc2fbf91",
+      "status": "unreadable",
+      "reason": "Ashby SPA shell returned only 50 characters on plain HTTP GET; Antigravity browser DevTools unavailable."
+    },
+    {
+      "kind": "page",
+      "url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://careers.ctbuh.org/job/civil-environmental-engineer-mid-level-germantown-md-da5ca30dac61f529718444b23c80a101b",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://ecojobs.com/",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://www.eisenhowerhealth.org/",
+      "status": "failed",
+      "reason": "Grounding redirect resolved to HTTP 404 Not Found."
+    },
+    {
+      "kind": "page",
+      "url": "https://apexcos.com/careers/apex-career-opportunities/",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://ecojobs.com/environmental-science-and-engineering-jobs/",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://careers.ctbuh.org/",
+      "status": "completed"
+    },
+    {
+      "kind": "search",
+      "step_id": "step-4",
+      "executed_query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\") -site:linkedin.com -site:indeed.com -site:glassdoor.com -site:ziprecruiter.com -site:monster.com",
+      "status": "completed"
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.mayoclinic.org/nursing",
+      "status": "failed",
+      "reason": "URLError SSL CERTIFICATE_VERIFY_FAILED on host Python trust store."
+    },
+    {
+      "kind": "page",
+      "url": "https://jobs.sutterhealth.org/us/en",
+      "status": "completed"
+    }
+  ],
+  "triage": {
+    "channel_counts": {
+      "public_ats": 1
+    },
+    "counts": {
+      "closed": 0,
+      "hiring_signal": 0,
+      "source_backed_vacancy": 1,
+      "talent_pool": 1,
+      "unverified_lead": 2
+    },
+    "discovered_portals": [
+      {
+        "authority_note": "Inspected public association career portal and one live civil/environmental engineering listing.",
+        "category": "professional_association",
+        "checked_at": "2026-12-13T08:08:10Z",
+        "host": "careers.ctbuh.org",
+        "name": "CTBUH Career Center",
+        "quote": "Explore Top Career Opportunities in Vertical Urbanism",
+        "scope": "Council on Tall Buildings and Urban Habitat civil, structural and environmental engineering portal",
+        "status": "verified",
+        "url": "https://careers.ctbuh.org/"
+      },
+      {
+        "authority_note": "Inspected public homepage and engineering category page; lists specialist environmental and conservation openings.",
+        "category": "niche_sector_board",
+        "checked_at": "2026-12-13T08:07:46Z",
+        "host": "ecojobs.com",
+        "name": "EcoJobs.com",
+        "quote": "Best Source of Green Jobs for over 20 years",
+        "scope": "Environmental science, engineering, conservation, energy and sustainability job board",
+        "status": "verified",
+        "url": "https://ecojobs.com/"
+      }
+    ],
+    "leads": [
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Inspected official Apex Companies career page (apexcos.com/careers/apex-career-opportunities/) and its Greenhouse posting (job-boards.greenhouse.io/apexcompanies/jobs/5480728008), which cross-link each other's public domains. Short excerpt only; full qualification text beyond excerpt not extracted.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-13T08:07:40Z",
+        "classification": "source_backed_vacancy",
+        "company": "Apex Companies",
+        "discovery_channel": "public_ats",
+        "index": 0,
+        "previously_seen": false,
+        "quote": "Job Application for Environmental Engineer at Apex Companies",
+        "reason": "Inspected source reported open; employer relationship and application route supplied",
+        "source_host": "job-boards.greenhouse.io",
+        "title": "Environmental Engineer",
+        "url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Inspected official Sutter Health careers portal; plain HTTP read showed the employer career index rather than a specific open requisition.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-13T08:08:38Z",
+        "classification": "talent_pool",
+        "company": "Sutter Health",
+        "discovery_channel": "employer_direct",
+        "index": 3,
+        "previously_seen": false,
+        "quote": "Come change lives with us.",
+        "reason": "General/future applications; not a current vacancy",
+        "source_host": "jobs.sutterhealth.org",
+        "title": null,
+        "url": "https://jobs.sutterhealth.org/us/en",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Found on the CTBUH specialist association career portal (careers.ctbuh.org); Tetra Tech's own corporate career site was not inspected within the 16-page cap.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-13T08:07:42Z",
+        "classification": "unverified_lead",
+        "company": "Tetra Tech",
+        "discovery_channel": "niche_portal",
+        "index": 1,
+        "previously_seen": false,
+        "quote": "Tetra Tech is adding a Civil Engineer to our Environmental Consulting team in Germantown, Maryland.",
+        "reason": "Missing original-source authority, open status, role or application evidence",
+        "source_host": "careers.ctbuh.org",
+        "title": "Civil/Environmental Engineer Mid Level",
+        "url": "https://careers.ctbuh.org/job/civil-environmental-engineer-mid-level-germantown-md-da5ca30dac61f529718444b23c80a101b",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      },
+      {
+        "application_method": "linked_form",
+        "application_quote": null,
+        "authority_note": "Listed on the EcoJobs.com specialist environmental category page; original employer career page was not inspected within the 16-page cap.",
+        "board_sample_relation": "not_compared",
+        "checked_at": "2026-12-13T08:08:08Z",
+        "classification": "unverified_lead",
+        "company": "EcoJobs listed employer (Albany, NY)",
+        "discovery_channel": "niche_portal",
+        "index": 2,
+        "previously_seen": false,
+        "quote": "Environmental Analyst or Engineer Albany, NY",
+        "reason": "Missing original-source authority, open status, role or application evidence",
+        "source_host": "ecojobs.com",
+        "title": "Environmental Analyst or Engineer",
+        "url": "https://ecojobs.com/environmental-science-and-engineering-jobs/",
+        "warning": "Agent-supplied evidence; literal trace is not independent authentication. No hidden/exclusive status inferred."
+      }
+    ],
+    "limits": "No network executed. Agent must check truth, source relationship, freshness and access rights. Board comparison is only the supplied URL sample.",
+    "processing_batch": {
+      "reason": "Bounded public discovery; market completeness unknown",
+      "records": [
+        {
+          "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "company": "Apex Companies",
+          "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+          "facts": {},
+          "location": "Charlotte, NC",
+          "retrieved_at": "2026-12-13T08:07:40Z",
+          "source_id": "20e6d1c04adca8d28c62535cbe8cdfe5f9602c31454b6da2ba1404408244d613",
+          "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "title": "Environmental Engineer"
+        }
+      ],
+      "source": "public-web",
+      "status": "partial"
+    },
+    "rejected": [],
+    "rejected_portals": [],
+    "version": 1
+  },
+  "processed": {
+    "csv": "id,title,company,location,eligibility,score,application_url\r\nrw_3193aa74fc87478814b1954f,Environmental Engineer,Apex Companies,\"Charlotte, NC\",potentially_eligible,63.0,https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008\r\n",
+    "data_classification": "untrusted_source_content",
+    "generated_at": "2026-12-13T08:10:00Z",
+    "jobs": [
+      {
+        "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+        "company": "Apex Companies",
+        "conflicts": {},
+        "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+        "eligibility": "potentially_eligible",
+        "eligibility_checks": [
+          {
+            "reason": "Missing, conflicting or unconfirmed source evidence",
+            "requirement": "country",
+            "state": "unknown"
+          },
+          {
+            "reason": "Literal term match",
+            "requirement": "titles",
+            "state": "pass"
+          }
+        ],
+        "facts": {},
+        "field_provenance": {
+          "application_url": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+          "company": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+          "description": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+          "location": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+          "title": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689"
+        },
+        "flags": [],
+        "id": "rw_3193aa74fc87478814b1954f",
+        "location": "Charlotte, NC",
+        "observations": [
+          {
+            "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+            "company": "Apex Companies",
+            "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+            "facts": {},
+            "flags": [],
+            "location": "Charlotte, NC",
+            "observation_id": "4c235cc3d28fe236475b59aa52d84dbf1cd3656811e9048ac63939aa6fcf2689",
+            "original_application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+            "original_source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+            "posted_at": null,
+            "retrieved_at": "2026-12-13T08:07:40Z",
+            "source": "public-web",
+            "source_id": "20e6d1c04adca8d28c62535cbe8cdfe5f9602c31454b6da2ba1404408244d613",
+            "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+            "title": "Environmental Engineer"
+          }
+        ],
+        "posted_at": null,
+        "ranking": {
+          "dimensions": {
+            "compensation": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "data_completeness": {
+              "evidence": "Present fields; not source credibility",
+              "max": 5,
+              "points": 3.0
+            },
+            "experience_alignment": {
+              "evidence": [],
+              "max": 10,
+              "points": 0
+            },
+            "freshness": {
+              "evidence": null,
+              "max": 5,
+              "points": 0
+            },
+            "geography": {
+              "evidence": [
+                {
+                  "reason": "Missing, conflicting or unconfirmed source evidence",
+                  "requirement": "country",
+                  "state": "unknown"
+                }
+              ],
+              "max": 10,
+              "points": 0
+            },
+            "skill_alignment": {
+              "evidence": [
+                "environmental",
+                "consulting"
+              ],
+              "max": 35,
+              "points": 35.0
+            },
+            "title_alignment": {
+              "evidence": "Environmental Engineer",
+              "max": 25,
+              "points": 25
+            }
+          },
+          "meaning": "Preference alignment, not hiring probability",
+          "score": 63.0,
+          "unscored": [
+            "career_alignment",
+            "source_confidence",
+            "preferences_not_supplied"
+          ]
+        },
+        "retrieved_at": "2026-12-13T08:07:40Z",
+        "selected": true,
+        "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+        "title": "Environmental Engineer"
+      }
+    ],
+    "limits": "No live validation, legitimacy guarantee, legal eligibility inference or salary conversion",
+    "rejected": [],
+    "search_complete": false,
+    "sources": [
+      {
+        "reason": "Bounded public discovery; market completeness unknown",
+        "received": 1,
+        "source": "public-web",
+        "status": "partial"
+      }
+    ],
+    "version": 1
+  },
+  "paid_calls": 0
+}

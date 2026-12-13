@@ -1,0 +1,8 @@
+{
+  "mode": "exploratory acquisition before the audited repeat",
+  "planned_query_cap": 6,
+  "observed_search_requests": 7,
+  "extra_request": "Northwell public employer keyword search for 196450",
+  "audit": "failed query-bound check",
+  "resolution": "Preserve the issue. Count employer searches as queries and pages. Repeat acquisition under a new saved plan; audit all attempts including failures."
+}

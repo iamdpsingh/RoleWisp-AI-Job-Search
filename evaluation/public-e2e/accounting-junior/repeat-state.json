@@ -1,0 +1,11 @@
+{
+  "changes": [],
+  "not_observed": [],
+  "state": {
+    "events": [],
+    "jobs": {},
+    "version": 1
+  },
+  "version": 1,
+  "warning": "Not observed does not mean closed. No background monitoring occurs."
+}

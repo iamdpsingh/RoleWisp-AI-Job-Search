@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "action": "expand",
+  "roles": [
+    "Environmental Engineer",
+    "Registered Nurse"
+  ],
+  "locations": [
+    "United States"
+  ],
+  "capabilities": [
+    "web_search",
+    "public_fetch"
+  ],
+  "discovered_portals": [
+    {
+      "name": "Environmental Career Center",
+      "url": "https://environmentalcareer.com",
+      "category": "niche_sector_board"
+    },
+    {
+      "name": "ASCE Career Connections",
+      "url": "https://careers.asce.org",
+      "category": "professional_association"
+    },
+    {
+      "name": "AAPACN Career Center",
+      "url": "https://www.aapacn.org",
+      "category": "nursing_association"
+    }
+  ],
+  "discovered_employers": [
+    {
+      "name": "SCS Engineers",
+      "url": "https://www.scsengineers.com/careers/"
+    },
+    {
+      "name": "MaineHealth",
+      "url": "https://www.careersatmainehealth.org"
+    }
+  ],
+  "remaining_queries": 4,
+  "remaining_pages": 12
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "action": "plan",
+  "roles": [
+    "Accountant",
+    "Registered Nurse",
+    "Mechanical Engineer"
+  ],
+  "locations": [
+    "United States"
+  ],
+  "capabilities": [
+    "web_search",
+    "public_fetch"
+  ],
+  "channels": [
+    "employer_direct",
+    "public_ats"
+  ],
+  "max_queries": 8,
+  "max_pages": 24
+}

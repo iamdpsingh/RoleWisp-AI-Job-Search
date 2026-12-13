@@ -1,0 +1,72 @@
+{
+  "action": "expand",
+  "disclosure": "Bounded Hop-2 expansion over discovered public portals and employers. Counts toward the run's shared query and page caps. No query has executed.",
+  "excluded_domains": [],
+  "exhaustive": false,
+  "max_pages": 12,
+  "max_queries": 4,
+  "paid_calls_authorised": false,
+  "planned_queries": 4,
+  "public_page_verification_available": true,
+  "steps": [
+    {
+      "available": true,
+      "category": "niche_sector_board",
+      "channel": "niche_portal_hop",
+      "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+      "id": "expand-1",
+      "query": "\"Environmental Engineer\" \"United States\" site:environmentalcareer.com",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Environmental Engineer",
+      "target_host": "environmentalcareer.com",
+      "target_name": "Environmental Career Center",
+      "target_url": "https://environmentalcareer.com/"
+    },
+    {
+      "available": true,
+      "category": "professional_association",
+      "channel": "niche_portal_hop",
+      "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+      "id": "expand-2",
+      "query": "\"Environmental Engineer\" \"United States\" site:careers.asce.org",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Environmental Engineer",
+      "target_host": "careers.asce.org",
+      "target_name": "ASCE Career Connections",
+      "target_url": "https://careers.asce.org/"
+    },
+    {
+      "available": true,
+      "category": "nursing_association",
+      "channel": "niche_portal_hop",
+      "execution_gate": "inspect original portal page and linked employer postings within shared page cap",
+      "id": "expand-3",
+      "query": "\"Environmental Engineer\" \"United States\" site:www.aapacn.org",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Environmental Engineer",
+      "target_host": "www.aapacn.org",
+      "target_name": "AAPACN Career Center",
+      "target_url": "https://www.aapacn.org/"
+    },
+    {
+      "available": true,
+      "channel": "employer_hop",
+      "execution_gate": "inspect original employer career page within shared page cap",
+      "id": "expand-4",
+      "query": "\"Environmental Engineer\" site:www.scsengineers.com (careers OR jobs OR vacancies OR apply)",
+      "region": "United States",
+      "requires": "web_search",
+      "role": "Environmental Engineer",
+      "target_host": "www.scsengineers.com",
+      "target_name": "SCS Engineers",
+      "target_url": "https://www.scsengineers.com/careers/"
+    }
+  ],
+  "unplanned_targets": [
+    "https://www.careersatmainehealth.org/"
+  ],
+  "version": 1
+}

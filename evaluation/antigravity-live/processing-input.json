@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "now": "2026-12-13T08:10:00Z",
+  "requirements": {
+    "titles": [
+      "Environmental Engineer"
+    ],
+    "country": "US",
+    "skills": [
+      "environmental",
+      "consulting"
+    ]
+  },
+  "batches": [
+    {
+      "reason": "Bounded public discovery; market completeness unknown",
+      "records": [
+        {
+          "application_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "company": "Apex Companies",
+          "description": "Job Application for Environmental Engineer at Apex Companies Back to jobs Environmental Engineer Charlotte, NC Apply\nAt Apex, we’re building more than a consulting and engineering firm—we’re creating a place where your career accelerates, your contributions matter, and your potential is fully realized.",
+          "facts": {},
+          "location": "Charlotte, NC",
+          "retrieved_at": "2026-12-13T08:07:40Z",
+          "source_id": "20e6d1c04adca8d28c62535cbe8cdfe5f9602c31454b6da2ba1404408244d613",
+          "source_url": "https://job-boards.greenhouse.io/apexcompanies/jobs/5480728008",
+          "title": "Environmental Engineer"
+        }
+      ],
+      "source": "public-web",
+      "status": "partial"
+    }
+  ]
+}

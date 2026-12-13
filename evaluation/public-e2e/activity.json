@@ -1,0 +1,140 @@
+[
+  {
+    "kind": "search",
+    "step_id": "step-1",
+    "executed_query": "\"Accountant\" \"United States\" (careers OR vacancies OR \"open positions\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "search",
+    "step_id": "step-2",
+    "executed_query": "\"Registered Nurse\" \"United States\" (careers OR vacancies OR \"open positions\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "search",
+    "step_id": "step-3",
+    "executed_query": "\"Mechanical Engineer\" \"United States\" (careers OR vacancies OR \"open positions\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "search",
+    "step_id": "step-4",
+    "executed_query": "\"Accountant\" \"United States\" (\"job description\" OR \"apply for this job\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "search",
+    "step_id": "step-5",
+    "executed_query": "\"Registered Nurse\" \"United States\" (\"job description\" OR \"apply for this job\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "search",
+    "step_id": "step-6",
+    "executed_query": "\"Mechanical Engineer\" \"United States\" (\"job description\" OR \"apply for this job\")",
+    "status": "completed",
+    "note": "Executed in one of two batches of three web search requests; individual result attribution is not exhaustive."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+    "status": "failed",
+    "reason": "Text-reader access error; employer index link was inspected earlier during exploration."
+  },
+  {
+    "kind": "page",
+    "url": "https://www.getcount.com/us/careers",
+    "status": "completed",
+    "reason": "Employer index and talent-pool section."
+  },
+  {
+    "kind": "page",
+    "url": "https://www.getcount.com/us/careers/accountant-customer-support",
+    "status": "completed",
+    "reason": "Original role and public recruiting route."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+    "status": "failed",
+    "reason": "Text-reader access error; browser fallback followed."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.saic.com/jobs/18516152-mechanical-engineer",
+    "status": "completed",
+    "reason": "Original role with geographic and clearance restrictions."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+    "status": "failed",
+    "reason": "Text-reader access error; browser fallback followed."
+  },
+  {
+    "kind": "page",
+    "url": "https://www.automatiqgpt.ai/careers/revenue-accountant",
+    "status": "completed",
+    "reason": "Explicit future opening."
+  },
+  {
+    "kind": "page",
+    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+    "status": "unreadable",
+    "reason": "Text reader returned zero readable lines."
+  },
+  {
+    "kind": "page",
+    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+    "status": "failed",
+    "reason": "Old browser handle was unavailable; no page content read."
+  },
+  {
+    "kind": "page",
+    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+    "status": "unreadable",
+    "reason": "New browser initially showed the app loading shell."
+  },
+  {
+    "kind": "page",
+    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/196450",
+    "status": "completed",
+    "reason": "Rendered browser showed original role, licence and APPLY NOW."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.apple.com/en-us/details/200666154-0836/mechanical-engineer",
+    "status": "completed",
+    "reason": "Browser confirmed unavailable role."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.saic.com/jobs/18541606-mechanical-engineer",
+    "status": "completed",
+    "reason": "Browser confirmed role, mandatory requirements and exact application URL."
+  },
+  {
+    "kind": "employer_search",
+    "url": "https://jobs.northwell.edu/job-search-results/",
+    "status": "completed",
+    "reason": "Fresh official employer page publicly links its Oracle recruiting host. Counted as both query and page."
+  },
+  {
+    "kind": "page",
+    "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
+    "status": "unreadable",
+    "reason": "Following the official employer link verified the exact public Oracle CX_2 destination. The text reader returned an empty app shell; no login occurred."
+  },
+  {
+    "kind": "page",
+    "url": "https://jobs.saic.com/pages/mechanical-engineering-careers",
+    "status": "completed",
+    "reason": "Fresh bounded recheck succeeded. Employer index links both observed mechanical-engineering role URLs."
+  }
+]

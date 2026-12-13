@@ -1,0 +1,66 @@
+{
+  "dataset_sha256": "c64807185d55d4d894f4fb3c07837f9a136c4982076b79776b33653eb4960b5a",
+  "pairs": 25,
+  "observations": 50,
+  "duplicate_pairs": 13,
+  "references": {
+    "ai_job_search": "143aa6c00e5bf0faa8838619449953fb4e468af6",
+    "vindex": "cec0d276effe9397198b1a33726e488942eb2907"
+  },
+  "ai_job_search_identity": {
+    "tp": 12,
+    "fp": 7,
+    "fn": 1,
+    "precision": 0.631578947368421,
+    "recall": 0.9230769230769231,
+    "errors": [
+      "company-alias-same-source",
+      "distinct-requisition",
+      "different-city",
+      "same-generic-portal",
+      "distinct-fragment",
+      "distinct-query-id",
+      "same-source-new-id",
+      "international"
+    ]
+  },
+  "vindex_identity": {
+    "tp": 10,
+    "fp": 0,
+    "fn": 3,
+    "precision": 1.0,
+    "recall": 0.7692307692307693,
+    "errors": [
+      "fragment-id",
+      "company-alias-same-source",
+      "syndicated-with-no-common-identity"
+    ]
+  },
+  "rolewisp_identity": {
+    "tp": 12,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.9230769230769231,
+    "errors": [
+      "syndicated-with-no-common-identity"
+    ]
+  },
+  "offline_processing": {
+    "100": {
+      "runs": 3,
+      "median_seconds": 0.009582209400832653,
+      "peak_python_bytes": 757245,
+      "identical_outputs": true
+    },
+    "1000": {
+      "runs": 3,
+      "median_seconds": 0.371565000154078,
+      "peak_python_bytes": 6562214,
+      "identical_outputs": true
+    }
+  },
+  "python": "3.13.4",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "scope": "Synthetic pair-level identity, not complete source pipelines, model quality or live tools"
+}
