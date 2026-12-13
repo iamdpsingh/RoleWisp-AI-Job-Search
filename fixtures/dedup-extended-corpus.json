@@ -1,0 +1,1928 @@
+{
+  "version": 1,
+  "kind": "curated-multi-source-extended-pairs",
+  "label_policy": "Curated multi-source duplicate and near-miss pairs across non-technical and technical occupations; offline benchmark, not live provider crawl",
+  "now": "2026-12-13T09:00:00Z",
+  "pairs": [
+    {
+      "name": "dup-01-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-0",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://boards.greenhouse.io/org/jobs/1001?id=0",
+          "application_url": "https://boards.greenhouse.io/org/jobs/1001?id=0",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-0",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://niche-nursing.example.org/listing/0",
+          "application_url": "https://boards.greenhouse.io/org/jobs/1001?id=0",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-02-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-1",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://jobs.lever.co/org/role-2002?id=1",
+          "application_url": "https://jobs.lever.co/org/role-2002?id=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-1",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://niche-accounting.example.org/listing/1",
+          "application_url": "https://jobs.lever.co/org/role-2002?id=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-03-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-2",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://jobs.ashbyhq.com/org/pos-3003?id=2",
+          "application_url": "https://jobs.ashbyhq.com/org/pos-3003?id=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-2",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://niche-environmental.example.org/listing/2",
+          "application_url": "https://jobs.ashbyhq.com/org/pos-3003?id=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-04-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-3",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://org.wd5.myworkdayjobs.com/Careers/job/req-4004?id=3",
+          "application_url": "https://org.wd5.myworkdayjobs.com/Careers/job/req-4004?id=3",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-3",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://niche-logistics.example.org/listing/3",
+          "application_url": "https://org.wd5.myworkdayjobs.com/Careers/job/req-4004?id=3",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-05-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-4",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5005?id=4",
+          "application_url": "https://fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5005?id=4",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-4",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://niche-education.example.org/listing/4",
+          "application_url": "https://fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5005?id=4",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-06-direct-ats-link",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "srcA-5",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://jobs.smartrecruiters.com/Org/6006?id=5",
+          "application_url": "https://jobs.smartrecruiters.com/Org/6006?id=5",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "srcB-5",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://niche-hospitality.example.org/listing/5",
+          "application_url": "https://jobs.smartrecruiters.com/Org/6006?id=5",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-07-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-6",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/jobs/legal-7",
+          "application_url": "https://careers.legalorg1.example.com/jobs/legal-7",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-6",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://CAREERS.LEGALORG1.EXAMPLE.COM/jobs/legal-7?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.LEGALORG1.EXAMPLE.COM/jobs/legal-7?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-08-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-7",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/jobs/engineering-8",
+          "application_url": "https://careers.engineeringorg2.example.com/jobs/engineering-8",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-7",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://CAREERS.ENGINEERINGORG2.EXAMPLE.COM/jobs/engineering-8?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.ENGINEERINGORG2.EXAMPLE.COM/jobs/engineering-8?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-09-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-8",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://careers.civilorg3.example.com/jobs/civil-9",
+          "application_url": "https://careers.civilorg3.example.com/jobs/civil-9",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-8",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://CAREERS.CIVILORG3.EXAMPLE.COM/jobs/civil-9?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.CIVILORG3.EXAMPLE.COM/jobs/civil-9?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-10-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-9",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-10",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-10",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-9",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://CAREERS.HEALTHCAREORG4.EXAMPLE.COM/jobs/healthcare-10?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.HEALTHCAREORG4.EXAMPLE.COM/jobs/healthcare-10?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-11-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-10",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/nursing-11",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/nursing-11",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-10",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://CAREERS.NURSINGORG0.EXAMPLE.COM/jobs/nursing-11?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.NURSINGORG0.EXAMPLE.COM/jobs/nursing-11?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-12-tracking-param-and-host-case",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "trkA-11",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/accounting-12",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/accounting-12",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "trkB-11",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://CAREERS.ACCOUNTINGORG1.EXAMPLE.COM/jobs/accounting-12?utm_source=niche&gh_src=board&gclid=99",
+          "application_url": "https://CAREERS.ACCOUNTINGORG1.EXAMPLE.COM/jobs/accounting-12?utm_medium=social&fbclid=77",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-13-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-12",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs/environmental-13?a=1&b=2",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs/environmental-13?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-12",
+          "title": " Environmental Engineer ",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs/environmental-13?b=2&a=1",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs/environmental-13?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-14-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-13",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs/logistics-14?a=1&b=2",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs/logistics-14?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-13",
+          "title": " Supply Chain Planner ",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs/logistics-14?b=2&a=1",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs/logistics-14?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-15-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-14",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/jobs/education-15?a=1&b=2",
+          "application_url": "https://careers.educationorg4.example.com/jobs/education-15?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-14",
+          "title": " High School Chemistry Teacher ",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/jobs/education-15?b=2&a=1",
+          "application_url": "https://careers.educationorg4.example.com/jobs/education-15?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-16-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-15",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/jobs/hospitality-16?a=1&b=2",
+          "application_url": "https://careers.hospitalityorg0.example.com/jobs/hospitality-16?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-15",
+          "title": " Hotel Operations Manager ",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/jobs/hospitality-16?b=2&a=1",
+          "application_url": "https://careers.hospitalityorg0.example.com/jobs/hospitality-16?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-17-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-16",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/jobs/legal-17?a=1&b=2",
+          "application_url": "https://careers.legalorg1.example.com/jobs/legal-17?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-16",
+          "title": " Regulatory Compliance Analyst ",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/jobs/legal-17?b=2&a=1",
+          "application_url": "https://careers.legalorg1.example.com/jobs/legal-17?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-18-same-source-query-order",
+      "duplicate": true,
+      "sources": [
+        "employer-feed",
+        "employer-feed"
+      ],
+      "records": [
+        {
+          "source_id": "same-id-17",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/jobs/engineering-18?a=1&b=2",
+          "application_url": "https://careers.engineeringorg2.example.com/jobs/engineering-18?a=1&b=2",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "same-id-17",
+          "title": " Platform Reliability Engineer ",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/jobs/engineering-18?b=2&a=1",
+          "application_url": "https://careers.engineeringorg2.example.com/jobs/engineering-18?b=2&a=1",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-19-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-18",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://careers.civilorg3.example.com/jobs/civil-19",
+          "application_url": "https://careers.civilorg3.example.com/jobs/civil-19",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-18",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://portal-civil.example.net/posts/18",
+          "application_url": "https://portal-civil.example.net/posts/18/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Perform  bridge  deck  load  inspections,  non-destructive  concrete  testing,  and  municipal  compliance  logs. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-20-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-19",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-20",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-20",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-19",
+          "title": "CLINICAL PHARMACIST",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://portal-healthcare.example.net/posts/19",
+          "application_url": "https://portal-healthcare.example.net/posts/19/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Verify  inpatient  medication  orders,  antimicrobial  stewardship  reviews,  and  discharge  counseling. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-21-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-20",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/nursing-21",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/nursing-21",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-20",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://portal-nursing.example.net/posts/20",
+          "application_url": "https://portal-nursing.example.net/posts/20/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Valid  Oregon  RN  license  and  two  years  acute  care  experience  required  for  full-time  ICU  shift  rotation. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-22-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-21",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/accounting-22",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/accounting-22",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-21",
+          "title": "SENIOR STAFF ACCOUNTANT",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://portal-accounting.example.net/posts/21",
+          "application_url": "https://portal-accounting.example.net/posts/21/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Minimum  five  years  public  accounting  and  CPA  preparation  supporting  quarterly  audit  reconciliations. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-23-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-22",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs/environmental-23",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs/environmental-23",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-22",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://portal-environmental.example.net/posts/22",
+          "application_url": "https://portal-environmental.example.net/posts/22/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Field  soil  and  groundwater  remediation  engineering  requiring  FE  or  PE  certification  and  NEPA  reporting. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-24-syndicated-cross-host-employer-and-niche",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "syn-emp-23",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs/logistics-24",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs/logistics-24",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-brd-23",
+          "title": "SUPPLY CHAIN PLANNER",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://portal-logistics.example.net/posts/23",
+          "application_url": "https://portal-logistics.example.net/posts/23/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "  Demand  forecasting  and  multi-warehouse  inventory  allocation  across  West  Coast  cold-chain  terminals. ",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-25-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-24",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://jobs.education.example.com/openings/24",
+          "application_url": "https://jobs.education.example.com/openings/24#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-24",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://community.education.example.org/thread/24",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-26-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-25",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://jobs.hospitality.example.com/openings/25",
+          "application_url": "https://jobs.hospitality.example.com/openings/25#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-25",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://community.hospitality.example.org/thread/25",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-27-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-2",
+        "source-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-26",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://jobs.legal.example.com/openings/26",
+          "application_url": "https://jobs.legal.example.com/openings/26#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-26",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://community.legal.example.org/thread/26",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "maintain statutory filing calendars, aml transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-28-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-3",
+        "source-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-27",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://jobs.engineering.example.com/openings/27",
+          "application_url": "https://jobs.engineering.example.com/openings/27#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-27",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://community.engineering.example.org/thread/27",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "maintain linux kubernetes clusters, postgresql failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-29-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-0",
+        "source-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-28",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://jobs.civil.example.com/openings/28",
+          "application_url": "https://jobs.civil.example.com/openings/28#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-28",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://community.civil.example.org/thread/28",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "dup-30-syndicated-community-and-ats",
+      "duplicate": true,
+      "sources": [
+        "source-a-1",
+        "source-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "syn-noapp-29",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://jobs.healthcare.example.com/openings/29",
+          "application_url": "https://jobs.healthcare.example.com/openings/29#apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "syn-com-29",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://community.healthcare.example.org/thread/29",
+          "application_url": null,
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-01-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-0",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/001",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/001",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-0",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/002",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/002",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-02-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-1",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/101",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/101",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-1",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/102",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/102",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-03-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-2",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs/201",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs/201",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-2",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs/202",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs/202",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-04-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-3",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs/301",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs/301",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-3",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs/302",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs/302",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-05-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-4",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/jobs/401",
+          "application_url": "https://careers.educationorg4.example.com/jobs/401",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-4",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/jobs/402",
+          "application_url": "https://careers.educationorg4.example.com/jobs/402",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-06-distinct-requisition-path",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "reqA-5",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/jobs/501",
+          "application_url": "https://careers.hospitalityorg0.example.com/jobs/501",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "reqB-5",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/jobs/502",
+          "application_url": "https://careers.hospitalityorg0.example.com/jobs/502",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-07-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-6",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/jobs/legal-a-6",
+          "application_url": "https://careers.legalorg1.example.com/jobs/legal-a-6",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-6",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "San Diego, CA",
+          "source_url": "https://careers.legalorg1.example.com/jobs/legal-b-6",
+          "application_url": "https://careers.legalorg1.example.com/jobs/legal-b-6",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-08-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-7",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/jobs/engineering-a-7",
+          "application_url": "https://careers.engineeringorg2.example.com/jobs/engineering-a-7",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-7",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Dallas, TX",
+          "source_url": "https://careers.engineeringorg2.example.com/jobs/engineering-b-7",
+          "application_url": "https://careers.engineeringorg2.example.com/jobs/engineering-b-7",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-09-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-8",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://careers.civilorg3.example.com/jobs/civil-a-8",
+          "application_url": "https://careers.civilorg3.example.com/jobs/civil-a-8",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-8",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Atlanta, GA",
+          "source_url": "https://careers.civilorg3.example.com/jobs/civil-b-8",
+          "application_url": "https://careers.civilorg3.example.com/jobs/civil-b-8",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-10-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-9",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-a-9",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-a-9",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-9",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Vancouver, BC",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-b-9",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs/healthcare-b-9",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-11-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-10",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/nursing-a-10",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/nursing-a-10",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-10",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Newark, NJ",
+          "source_url": "https://careers.nursingorg0.example.com/jobs/nursing-b-10",
+          "application_url": "https://careers.nursingorg0.example.com/jobs/nursing-b-10",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-12-different-city-same-company",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "cityA-11",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/accounting-a-11",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/accounting-a-11",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "cityB-11",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "San Diego, CA",
+          "source_url": "https://careers.accountingorg1.example.com/jobs/accounting-b-11",
+          "application_url": "https://careers.accountingorg1.example.com/jobs/accounting-b-11",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-13-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "genA-12",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/careers",
+          "application_url": "https://careers.environmentalorg2.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-12",
+          "title": "Supply Chain Planner",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/careers",
+          "application_url": "https://careers.environmentalorg2.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-14-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "genA-13",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/careers",
+          "application_url": "https://careers.logisticsorg3.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-13",
+          "title": "High School Chemistry Teacher",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/careers",
+          "application_url": "https://careers.logisticsorg3.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-15-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "genA-14",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/careers",
+          "application_url": "https://careers.educationorg4.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-14",
+          "title": "Hotel Operations Manager",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://careers.educationorg4.example.com/careers",
+          "application_url": "https://careers.educationorg4.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-16-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "genA-15",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/careers",
+          "application_url": "https://careers.hospitalityorg0.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-15",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://careers.hospitalityorg0.example.com/careers",
+          "application_url": "https://careers.hospitalityorg0.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-17-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "genA-16",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/careers",
+          "application_url": "https://careers.legalorg1.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-16",
+          "title": "Platform Reliability Engineer",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://careers.legalorg1.example.com/careers",
+          "application_url": "https://careers.legalorg1.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-18-generic-root-careers-link",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "genA-17",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/careers",
+          "application_url": "https://careers.engineeringorg2.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "genB-17",
+          "title": "Civil Structural Inspector",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://careers.engineeringorg2.example.com/careers",
+          "application_url": "https://careers.engineeringorg2.example.com/apply",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines. Additional duties apply.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-19-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-18",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://careers.civilorg3.example.com/jobs?requisitionId=req181",
+          "application_url": "https://careers.civilorg3.example.com/jobs?requisitionId=req181",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-18",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://careers.civilorg3.example.com/jobs?requisitionId=req182",
+          "application_url": "https://careers.civilorg3.example.com/jobs?requisitionId=req182",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-20-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-19",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs?requisitionId=req191",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs?requisitionId=req191",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-19",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://careers.healthcareorg4.example.com/jobs?requisitionId=req192",
+          "application_url": "https://careers.healthcareorg4.example.com/jobs?requisitionId=req192",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-21-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-20",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs?requisitionId=req201",
+          "application_url": "https://careers.nursingorg0.example.com/jobs?requisitionId=req201",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-20",
+          "title": "Registered Nurse (ICU)",
+          "company": "Cedar Valley Medical Center",
+          "location": "Portland, OR",
+          "source_url": "https://careers.nursingorg0.example.com/jobs?requisitionId=req202",
+          "application_url": "https://careers.nursingorg0.example.com/jobs?requisitionId=req202",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Valid Oregon RN license and two years acute care experience required for full-time ICU shift rotation.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-22-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-21",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs?requisitionId=req211",
+          "application_url": "https://careers.accountingorg1.example.com/jobs?requisitionId=req211",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-21",
+          "title": "Senior Staff Accountant",
+          "company": "Northbridge Advisory LLP",
+          "location": "Chicago, IL",
+          "source_url": "https://careers.accountingorg1.example.com/jobs?requisitionId=req212",
+          "application_url": "https://careers.accountingorg1.example.com/jobs?requisitionId=req212",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Minimum five years public accounting and CPA preparation supporting quarterly audit reconciliations.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-23-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-22",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs?requisitionId=req221",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs?requisitionId=req221",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-22",
+          "title": "Environmental Engineer",
+          "company": "Terrascope Remediation Co.",
+          "location": "Denver, CO",
+          "source_url": "https://careers.environmentalorg2.example.com/jobs?requisitionId=req222",
+          "application_url": "https://careers.environmentalorg2.example.com/jobs?requisitionId=req222",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Field soil and groundwater remediation engineering requiring FE or PE certification and NEPA reporting.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-24-distinct-query-requisition",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "qidA-23",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs?requisitionId=req231",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs?requisitionId=req231",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        },
+        {
+          "source_id": "qidB-23",
+          "title": "Supply Chain Planner",
+          "company": "Harborline Logistics Group",
+          "location": "Seattle, WA",
+          "source_url": "https://careers.logisticsorg3.example.com/jobs?requisitionId=req232",
+          "application_url": "https://careers.logisticsorg3.example.com/jobs?requisitionId=req232",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Demand forecasting and multi-warehouse inventory allocation across West Coast cold-chain terminals.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-25-different-employer-variant",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "cmpA-24",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District",
+          "location": "Madison, WI",
+          "source_url": "https://niche-a.example.org/p/24",
+          "application_url": "https://niche-a.example.org/p/24",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        },
+        {
+          "source_id": "cmpB-24",
+          "title": "High School Chemistry Teacher",
+          "company": "Oakridge Unified District North",
+          "location": "Madison, WI",
+          "source_url": "https://niche-b.example.net/p/24",
+          "application_url": "https://niche-b.example.net/p/24",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Secondary science instruction requiring valid state chemistry teaching credential and laboratory safety training.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-26-distinct-requirements-body",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "bdyA-25",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://niche-a.example.org/r/25",
+          "application_url": "https://niche-a.example.org/r/25",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation.",
+          "facts": {}
+        },
+        {
+          "source_id": "bdyB-25",
+          "title": "Hotel Operations Manager",
+          "company": "Crestview Hospitality Inc.",
+          "location": "Austin, TX",
+          "source_url": "https://niche-b.example.net/r/25",
+          "application_url": "https://niche-b.example.net/r/25",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Oversee front-desk staffing, housekeeping vendor schedules, and nightly revenue reconciliation. Night shift weekend coverage required.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-27-different-employer-variant",
+      "duplicate": false,
+      "sources": [
+        "board-a-2",
+        "board-b-2"
+      ],
+      "records": [
+        {
+          "source_id": "cmpA-26",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust",
+          "location": "Boston, MA",
+          "source_url": "https://niche-a.example.org/p/26",
+          "application_url": "https://niche-a.example.org/p/26",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        },
+        {
+          "source_id": "cmpB-26",
+          "title": "Regulatory Compliance Analyst",
+          "company": "Meridian Mutual Trust North",
+          "location": "Boston, MA",
+          "source_url": "https://niche-b.example.net/p/26",
+          "application_url": "https://niche-b.example.net/p/26",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain statutory filing calendars, AML transaction monitoring documentation, and audit responses.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-28-distinct-requirements-body",
+      "duplicate": false,
+      "sources": [
+        "board-a-3",
+        "board-b-3"
+      ],
+      "records": [
+        {
+          "source_id": "bdyA-27",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://niche-a.example.org/r/27",
+          "application_url": "https://niche-a.example.org/r/27",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines.",
+          "facts": {}
+        },
+        {
+          "source_id": "bdyB-27",
+          "title": "Platform Reliability Engineer",
+          "company": "Latticework Systems Ltd.",
+          "location": "Toronto, ON",
+          "source_url": "https://niche-b.example.net/r/27",
+          "application_url": "https://niche-b.example.net/r/27",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Maintain Linux Kubernetes clusters, PostgreSQL failover runbooks, and telemetry alert pipelines. Night shift weekend coverage required.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-29-different-employer-variant",
+      "duplicate": false,
+      "sources": [
+        "board-a-0",
+        "board-b-0"
+      ],
+      "records": [
+        {
+          "source_id": "cmpA-28",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://niche-a.example.org/p/28",
+          "application_url": "https://niche-a.example.org/p/28",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        },
+        {
+          "source_id": "cmpB-28",
+          "title": "Civil Structural Inspector",
+          "company": "Keystone Transit Authority North",
+          "location": "Pittsburgh, PA",
+          "source_url": "https://niche-b.example.net/p/28",
+          "application_url": "https://niche-b.example.net/p/28",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Perform bridge deck load inspections, non-destructive concrete testing, and municipal compliance logs.",
+          "facts": {}
+        }
+      ]
+    },
+    {
+      "name": "neg-30-distinct-requirements-body",
+      "duplicate": false,
+      "sources": [
+        "board-a-1",
+        "board-b-1"
+      ],
+      "records": [
+        {
+          "source_id": "bdyA-29",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://niche-a.example.org/r/29",
+          "application_url": "https://niche-a.example.org/r/29",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling.",
+          "facts": {}
+        },
+        {
+          "source_id": "bdyB-29",
+          "title": "Clinical Pharmacist",
+          "company": "Redwood Community Health",
+          "location": "Sacramento, CA",
+          "source_url": "https://niche-b.example.net/r/29",
+          "application_url": "https://niche-b.example.net/r/29",
+          "retrieved_at": "2026-12-13T09:00:00Z",
+          "description": "Verify inpatient medication orders, antimicrobial stewardship reviews, and discharge counseling. Night shift weekend coverage required.",
+          "facts": {}
+        }
+      ]
+    }
+  ]
+}

@@ -180,6 +180,26 @@ class Processing(unittest.TestCase):
         self.assertEqual(len(out["jobs"]), 3)
         self.assertTrue(any("ambiguous_identity" in job["flags"] for job in out["jobs"]))
 
+    def test_extended_multi_source_dedup_corpus(self):
+        fixture = json.loads((ROOT / "fixtures/dedup-extended-corpus.json").read_text())
+        pairs = fixture["pairs"]
+        self.assertEqual(len(pairs), 60)
+        self.assertEqual(sum(1 for x in pairs if x["duplicate"]), 30)
+        tp = fp = fn = 0
+        for pair in pairs:
+            batches = [{"source": src, "status": "complete", "records": [rec]} for src, rec in zip(pair["sources"], pair["records"])]
+            out = p.process({"version": 1, "now": fixture["now"], "batches": batches})
+            self.assertEqual(out["rejected"], [], pair["name"])
+            pred = len(out["jobs"]) == 1
+            if pred and pair["duplicate"]:
+                tp += 1
+            elif pred and not pair["duplicate"]:
+                fp += 1
+            elif not pred and pair["duplicate"]:
+                fn += 1
+        self.assertGreaterEqual(tp / (tp + fp), 0.98)
+        self.assertGreaterEqual(tp / (tp + fn), 0.95)
+
     def test_conflicting_fact_unknown(self):
         a, b = record(), record(source_id="b")
         b["description"] += " USA only."
